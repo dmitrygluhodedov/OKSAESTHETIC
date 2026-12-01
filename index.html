@@ -1,245 +1,265 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Oksaesthetic</title>
-<meta name="description" content="Oksaesthetic — камерная студия эстетики: уход за кожей, перманентный макияж, лазер и IPL.">
+<title>Oksaesthetic — Cosmetology, permanent makeup &amp; laser in Costa Adeje, Tenerife</title>
+<meta name="description" content="Professional cosmetology, permanent makeup and laser hair removal in Costa Adeje, Tenerife. 17+ years of experience, premium skincare and a personal approach.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
 <style>
 :root{
   --ivory:#F6F1EB; --sand:#EFE7DE; --tan:#E6DACD; --paper:#FFFDFA;
-  --ink:#2A2522; --body:#4A403A; --muted:#7A665A; --line:#DCCFC2;
+  --ink:#2A2522; --body:#4A403A; --muted:#75625A; --line:#DCCFC2; --line2:#CDBDAE;
   --clay:#8C5A48; --clay-d:#6E4536; --blush:#D8B4A2;
   --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
   --sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
   --gut:clamp(16px,5.5vw,80px);
+  --sec:clamp(56px,7vw,104px);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.65}
 a{color:var(--clay)} a:hover{color:var(--clay-d)}
 :focus-visible{outline:2px solid var(--clay);outline-offset:3px}
-h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;line-height:1.02}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;line-height:1.05}
 p{margin:0}
+img{max-width:100%}
 .wrap{padding-inline:var(--gut);max-width:1440px;margin-inline:auto}
 .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:400}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:.05em;font-weight:400;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;text-decoration:none;font:400 15px var(--sans);letter-spacing:.05em;transition:background .2s,color .2s,border-color .2s;cursor:pointer;border:1px solid transparent}
 .btn-dark{background:var(--ink);color:var(--ivory)} .btn-dark:hover{background:var(--clay);color:#fff}
-.btn-line{border:1px solid var(--ink);color:var(--ink)} .btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent} .btn-line:hover{background:var(--ink);color:var(--ivory)}
 .btn-clay{background:var(--clay);color:#fff} .btn-clay:hover{background:var(--clay-d);color:#fff}
-.ph{background:var(--tan);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;letter-spacing:.12em;text-align:center;padding:16px}
+.btn-out{border-color:var(--clay);color:var(--clay);background:transparent} .btn-out:hover{background:var(--clay);color:#fff}
+section{padding-block:var(--sec)}
+.sand{background:var(--sand)}
+.h2{font-size:clamp(38px,4.4vw,64px)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px}
+.sec-head h2{margin-top:12px}
+.sec-head p{max-width:440px;color:var(--body)}
+.wa-ic{width:18px;height:18px;flex-shrink:0}
 
 /* header */
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(246,241,235,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(246,241,235,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px}
 .brand{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:var(--ink);flex-shrink:0}
 .wm{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1;letter-spacing:.26em;padding-left:.26em;white-space:nowrap}
 .wm-rule{width:36px;height:1px;background:var(--clay)}
 .brand:hover .wm{color:var(--clay)}
-.lockup{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.lockup .wm{font-size:clamp(22px,2.4vw,30px);padding-left:0;color:var(--ivory)}
-.lockup .wm-rule{width:48px;background:var(--blush)}
-.lockup .sub{font-size:11px;letter-spacing:.4em;color:#BBAC9F;font-weight:400}
-.foot-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
-@media (max-width:640px){.foot-meta{align-items:flex-start;text-align:left}}
-nav.links{display:flex;gap:28px;font-size:15px;letter-spacing:.04em}
+nav.links{display:flex;gap:26px;font-size:15px;letter-spacing:.04em}
 nav.links a{color:var(--ink);text-decoration:none;font-weight:400} nav.links a:hover{color:var(--clay)}
-.right{display:flex;align-items:center;gap:16px}
+.right{display:flex;align-items:center;gap:14px}
 .lang{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px}
 .lang button{height:36px;min-width:44px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:400 13px var(--sans);letter-spacing:.08em;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--ink);color:var(--ivory)}
-.right .btn{min-height:46px;padding:0 24px}
+.right .btn{min-height:46px;padding:0 22px}
 @media (max-width:1180px){nav.links{display:none}}
-@media (max-width:560px){.right .btn{display:none}.wm{font-size:16px}.bar{min-height:72px}}
+@media (max-width:560px){.right .btn{display:none}.wm{font-size:16px}.bar{min-height:68px}}
 @media (max-width:400px){.wm{font-size:14px;letter-spacing:.22em;padding-left:.22em}.lang button{min-width:40px;padding:0 8px}}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(48px,7vw,96px)}
-.hero h1{font-size:clamp(48px,7vw,96px);letter-spacing:-.01em;margin-top:24px}
-.hero h1 em{color:var(--clay)}
-.hero p{font-size:clamp(17px,1.4vw,19px);color:var(--body);max-width:34em;margin-top:28px}
-.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.arch{display:block;width:100%;height:auto;object-fit:cover;object-position:50% 0%;background:var(--tan);aspect-ratio:560/600;max-width:100%;border-radius:12px}
-@media (max-width:820px){.hero{grid-template-columns:1fr}.arch{max-width:420px;width:100%;justify-self:center}}
-
-section{padding-block:clamp(64px,8vw,120px)}
-.sand{background:var(--sand)}
-.h2{font-size:clamp(40px,4.6vw,68px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(46px,6.4vw,92px);letter-spacing:-.01em;margin-top:22px}
+.hero h1 em{color:var(--clay);display:block}
+.hero .lead{font-size:clamp(17px,1.4vw,19px);color:var(--body);max-width:32em;margin-top:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line2);list-style:none;font-size:14px;letter-spacing:.06em;color:var(--body);font-weight:400}
+.trust li{display:flex;align-items:center;gap:10px}
+.trust li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--clay)}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:12px;background:var(--tan)}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.portrait{max-width:440px;justify-self:center;aspect-ratio:4/5}}
 
 /* philosophy */
-.phil-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.phil-top p{color:var(--body);font-size:clamp(17px,1.4vw,19px)}
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:64px}
-.pillar{border-top:1px solid #CDBDAE;padding-top:32px;display:flex;flex-direction:column;gap:10px}
-.pillar h3{font-size:30px;font-weight:400}
-.pillar p{color:var(--body);font-size:16px}
-@media (max-width:820px){.phil-top,.pillars{grid-template-columns:1fr}.pillars{gap:8px;margin-top:40px}}
+.phil{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,6vw,88px);align-items:center}
+.phil-img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:12px;background:var(--tan)}
+.phil-txt{display:flex;flex-direction:column;gap:20px}
+.phil-txt>p{color:var(--body);font-size:clamp(17px,1.4vw,19px);max-width:36em}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.pillar{border-top:1px solid var(--line2);padding-top:22px;display:flex;flex-direction:column;gap:8px}
+.pillar h3{font-size:27px;font-weight:400}
+.pillar p{color:var(--body);font-size:15.5px}
+@media (max-width:980px){.pillars{grid-template-columns:1fr;gap:4px;margin-top:8px}}
+@media (max-width:820px){.phil{grid-template-columns:1fr}.phil-img{display:none}}
 
 /* services */
-.svc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
-.svc-head h2{font-size:clamp(48px,5.5vw,76px);margin-top:14px}
-.svc-head p{max-width:420px;color:var(--body)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:28px;margin-top:56px}
-.card{background:var(--paper);border-radius:12px;padding:18px 18px 32px;display:flex;flex-direction:column;gap:24px}
-.card .ph{height:280px;border-radius:10px}
-.card .ph.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);align-items:stretch;justify-items:stretch;align-content:stretch;justify-content:stretch;gap:4px;padding:0;overflow:hidden;background:var(--paper)}
-.duo-cell{position:relative;overflow:hidden;min-width:0}
-.duo-cell .bg{position:absolute;inset:-24px;background-size:cover;background-position:center;filter:blur(16px);opacity:.9}
-.duo-cell img{position:absolute;inset:0 0 auto 0;display:block;width:100%;height:80%;object-fit:cover;transition:transform .8s ease}
-.card:hover .duo-cell img{transform:scale(1.06)}
-.duo-cell span{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(255,253,250,.92);color:var(--ink);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;white-space:nowrap;font-weight:400}
-@media (prefers-reduced-motion:reduce){.duo-cell img{transition:none}.card:hover .duo-cell img{transform:none}}
-.card .ph.photo{padding:0;overflow:hidden}
-.card .ph.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 68%;transition:transform .8s ease}
-.card:hover .ph.photo img{transform:scale(1.05)}
-@media (prefers-reduced-motion:reduce){.card .ph.photo img{transition:none}.card:hover .ph.photo img{transform:none}}
-.card-in{padding-inline:14px;display:flex;flex-direction:column;gap:12px}
-.card h3{font-size:34px;font-weight:400}
-.card p{color:var(--body);font-size:16px}
-.card ul{list-style:none;margin:0;padding:0 14px;flex-grow:1}
-.card li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #EAE0D5;font-size:16px;font-weight:400}
-.card li span:last-child{color:var(--muted);font-weight:300;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:24px;margin-top:44px}
+.cards2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px;margin-top:24px}
+.card{background:var(--paper);border-radius:12px;padding:18px 18px 28px;display:flex;flex-direction:column;gap:20px}
+.cards2 .card{padding-top:30px}
+.media{height:260px;border-radius:10px;overflow:hidden;background:var(--tan);position:relative}
+.media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.card:hover .media img{transform:scale(1.04)}
+.media.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:var(--paper)}
+.media.duo div{position:relative;overflow:hidden}
+.media.duo img{object-position:50% 50%}
+.media.tech{display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:26px;background:linear-gradient(160deg,#EBDFD2,#DCCBBB)}
+.media.tech b{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1;color:var(--ink)}
+.media.tech span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--body);font-weight:400}
+.media.tech ul{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-direction:column;gap:2px}
+.card .media.tech li{display:block;padding:0;border:0;font-size:14.5px;color:var(--body);font-weight:300}
+.card-in{padding-inline:12px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:32px;font-weight:400}
+.card-in p{color:var(--body);font-size:15.5px}
+.card ul.pl{list-style:none;margin:0;padding:0 12px}
+.card li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid #EAE0D5;font-size:15.5px;font-weight:400}
 .card li .nm{display:flex;flex-direction:column;gap:2px}
 .card li .nm em{font-style:normal;font-size:13px;line-height:1.4;color:var(--muted);font-weight:300}
-.card li span.pr{color:var(--ink);font-weight:400;white-space:nowrap;font-variant-numeric:tabular-nums}
-.card li span.pr small{font-size:12px;color:var(--muted);font-weight:300}
-.card li.grp{display:block;padding:26px 0 8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);border-bottom:1px solid #EAE0D5}
-.card .btn{margin-inline:14px;min-height:48px;border:1px solid var(--clay);color:var(--clay)}
-.card .btn:hover{background:var(--clay);color:#fff}
-@media (max-width:980px){.cards{grid-template-columns:1fr;max-width:560px}}
-
-/* process */
-.proc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,80px)}
-.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:24px;padding-block:30px;border-top:1px solid #CDBDAE}
-.step .n{font-family:var(--serif);font-size:44px;line-height:1;color:var(--clay)}
-.step h3{font-size:30px;font-weight:400;margin-bottom:6px}
-.step p{color:var(--body)}
-@media (max-width:820px){.proc{grid-template-columns:1fr}.step{grid-template-columns:52px minmax(0,1fr);gap:16px}.step .n{font-size:34px}}
-
-/* about */
-.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.about .ph{aspect-ratio:520/620;border-radius:12px;max-width:100%}
-.about .master{display:block;width:100%;height:auto;aspect-ratio:520/620;object-fit:cover;object-position:50% 38%;border-radius:12px;max-width:100%;background:var(--tan)}
-.about-txt{display:flex;flex-direction:column;gap:24px}
-.about-txt p{color:var(--body);font-size:clamp(17px,1.4vw,19px)}
-.about blockquote{margin:8px 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.4vw,32px);line-height:1.3;color:var(--clay)}
-@media (max-width:820px){.about{grid-template-columns:1fr}.about .ph,.about .master{max-width:420px}}
-
-/* reviews */
-.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:48px}
-.rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
-.rev-sum{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:400;letter-spacing:.03em;color:var(--ink);text-decoration:none;border:1px solid #CDBDAE;border-radius:999px;padding:10px 18px;background:var(--paper)}
-.rev-sum:hover{border-color:var(--clay);color:var(--clay)}
-.stars{color:#B8893A;letter-spacing:.08em}
-figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
-figcaption a{font-size:12px;letter-spacing:.06em;text-transform:none;font-weight:400}
-figcaption .who .stars{font-size:12px;margin-left:6px}
-figure{margin:0;background:var(--paper);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:24px}
-figure .q{font-family:var(--serif);font-size:56px;line-height:.5;color:var(--blush)}
-figure blockquote{margin:0;flex-grow:1;color:var(--body)}
-figcaption{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
-@media (max-width:900px){.revs{grid-template-columns:1fr}}
-
+.card li .pr{color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.card li .pr small{font-size:12px;color:var(--muted);font-weight:300}
+.card li.grp{display:block;padding:22px 0 8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay)}
 .card li.more{display:none}
 .card.open li.more{display:flex}
 .card.open li.grp.more{display:block}
-.card .toggle{margin-inline:14px;display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;background:transparent;border:1px solid var(--clay);color:var(--clay);border-radius:999px;font:400 15px var(--sans);letter-spacing:.04em;cursor:pointer;transition:background .2s,color .2s}
-.card .toggle:hover{background:var(--clay);color:#fff}
-.card .toggle i{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.card-act{display:flex;flex-direction:column;gap:12px;padding-inline:12px}
+.toggle{display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;background:transparent;border:1px solid var(--clay);color:var(--clay);border-radius:999px;font:400 15px var(--sans);letter-spacing:.04em;cursor:pointer;transition:background .2s,color .2s}
+.toggle:hover{background:var(--clay);color:#fff}
+.toggle i{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
 .card.open .toggle i{transform:translateY(2px) rotate(-135deg)}
-.card .toggle .o{display:none}.card.open .toggle .o{display:inline}.card.open .toggle .c{display:none}
-.card .wa-link{align-self:center;font-size:14px;letter-spacing:.04em;font-weight:400}
-@media (prefers-reduced-motion:reduce){.card .toggle i{transition:none}}
+.toggle .o{display:none}.card.open .toggle .o{display:inline}.card.open .toggle .c{display:none}
+.card .book-link{align-self:center;display:inline-flex;align-items:center;gap:8px;font-size:14px;letter-spacing:.04em;font-weight:400}
+.svc-note{margin-top:28px;font-size:14px;color:var(--muted);letter-spacing:.03em}
+@media (max-width:1060px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.cards,.cards2{grid-template-columns:1fr}.media{height:230px}}
 
-/* studio */
-.studio-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:repeat(2,clamp(220px,22vw,320px));gap:16px;margin-top:48px}
-.shot{position:relative;margin:0;padding:0;display:block;border-radius:12px;overflow:hidden;background:var(--tan)}
-.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
-.shot:hover img{transform:scale(1.03)}
-.shot span{position:absolute;left:14px;bottom:14px;background:rgba(255,253,250,.92);color:var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;font-weight:400}
-.shot.s1{grid-column:1;grid-row:1 / span 2;border-radius:12px}
-.shot.s2{grid-column:2;grid-row:1 / span 2}
-.shot.s3{grid-column:3;grid-row:1}
-.shot.s4{grid-column:3;grid-row:2}
-.studio-feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
-.feat{border-top:1px solid #CDBDAE;padding-top:22px;display:flex;flex-direction:column;gap:8px}
-.feat h3{font-size:28px;font-weight:400}
-.feat p{color:var(--body);font-size:16px}
-@media (max-width:900px){
-  .studio-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px}
-  .shot.s1{grid-column:1 / span 2;grid-row:auto;aspect-ratio:4/5;max-height:560px}
-  .shot.s2,.shot.s3,.shot.s4{grid-column:auto;grid-row:auto;aspect-ratio:3/4}
-  .shot.s4{grid-column:1 / span 2;aspect-ratio:16/10}
-  .studio-feats{grid-template-columns:1fr;gap:8px}
-}
-@media (prefers-reduced-motion:reduce){.shot img{transition:none}.shot:hover img{transform:none}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:center}
+.about-img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 100%;border-radius:12px;background:var(--tan)}
+.about-txt{display:flex;flex-direction:column;gap:18px}
+.about-txt p{color:var(--body);font-size:clamp(16.5px,1.3vw,18px)}
+details.creds{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin-top:8px}
+details.creds summary,.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:400;font-size:16px;letter-spacing:.02em}
+details summary::-webkit-details-marker{display:none}
+details summary i{flex-shrink:0;width:8px;height:8px;border-right:1.5px solid var(--clay);border-bottom:1.5px solid var(--clay);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+details[open] summary i{transform:rotate(-135deg)}
+details.creds ul{margin:0 0 20px;padding-left:18px;color:var(--body);display:flex;flex-direction:column;gap:6px;font-size:16px}
+@media (max-width:820px){.about{grid-template-columns:1fr}.about-img{max-width:420px}}
 
 /* works */
-.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px}
-.work{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:var(--tan)}
+.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.work{position:relative;margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:var(--tan)}
 .work img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .work:hover img{transform:scale(1.04)}
-.work span{position:absolute;left:14px;bottom:14px;background:rgba(255,253,250,.92);color:var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;font-weight:400}
-a.work-more{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:28px;background:var(--ink);color:var(--ivory);text-decoration:none;transition:background .3s}
+.work figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,253,250,.92);color:var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;font-weight:400}
+a.work-more{display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:26px;background:var(--ink);color:var(--ivory);text-decoration:none;transition:background .3s}
 a.work-more:hover{background:var(--clay);color:#fff}
-.work-more b{font-family:var(--serif);font-weight:300;font-size:32px;line-height:1.1}
+.work-more b{font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.1}
 .work-more small{font-size:13px;letter-spacing:.1em;color:#D9CFC5}
-@media (max-width:980px){.works{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.work-more b{font-size:24px}}
-/* news */
-.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:48px}
-.post{border-top:1px solid #CDBDAE;padding-top:28px;display:flex;flex-direction:column;gap:14px}
-.post .tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);font-weight:400}
-.post h3{font-size:32px;font-weight:400;line-height:1.1}
-.post p{color:var(--body);font-size:16px}
-.news-foot{margin-top:44px}
-@media (max-width:900px){.posts{grid-template-columns:1fr;gap:8px}}
-@media (prefers-reduced-motion:reduce){.work img{transition:none}.work:hover img{transform:none}}
+@media (max-width:980px){.works{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.work-more b{font-size:23px}}
+
+/* brands */
+.brand-list{display:flex;flex-wrap:wrap;gap:10px 12px;margin:36px 0 0;padding:0;list-style:none}
+.brand-list li{font-family:var(--serif);font-size:clamp(20px,1.8vw,26px);padding:8px 20px;border:1px solid var(--line2);border-radius:999px;background:var(--paper)}
+.brand-list li:first-child{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.nb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;margin-top:40px;background:var(--paper);border-radius:12px;overflow:hidden}
+.nb img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:30% 60%}
+.nb-txt{padding:clamp(26px,3.5vw,48px);display:flex;flex-direction:column;gap:14px}
+.nb-txt h3{font-size:clamp(34px,3.2vw,46px);font-weight:400}
+.nb-txt>p{color:var(--body);font-size:16px}
+.nb-txt ul{list-style:none;margin:6px 0 10px;padding:0}
+.nb-txt li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid #EAE0D5;font-weight:400;font-size:15.5px}
+.nb-txt li em{display:block;font-style:normal;font-size:13px;color:var(--muted);font-weight:300}
+.nb-txt li .pr{white-space:nowrap}
+.nb-txt .btn{align-self:flex-start}
+.disclaim{margin-top:16px;font-size:13px;color:var(--muted)}
+@media (max-width:860px){.nb{grid-template-columns:1fr}.nb img{min-height:0;aspect-ratio:3/2}}
+
+/* studio */
+.studio-grid{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:repeat(2,clamp(200px,20vw,300px));gap:14px;margin-top:40px}
+.shot{margin:0;border-radius:12px;overflow:hidden;background:var(--tan)}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.shot:hover img{transform:scale(1.03)}
+.shot.s1{grid-row:1 / span 2}
+@media (max-width:720px){.studio-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}.shot.s1{grid-column:1 / span 2;grid-row:auto;aspect-ratio:4/5}.shot.s2,.shot.s3{aspect-ratio:3/4}}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.rev-sum{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:400;letter-spacing:.03em;color:var(--ink);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:10px 18px;background:var(--paper)}
+.rev-sum:hover{border-color:var(--clay);color:var(--clay)}
+.stars{color:#9A7130;letter-spacing:.08em}
+.rev{margin:0;background:var(--paper);border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:20px}
+.rev .q{font-family:var(--serif);font-size:56px;line-height:.5;color:var(--blush)}
+.rev blockquote{margin:0;flex-grow:1;color:var(--body)}
+.rev figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.rev figcaption a{font-size:12px;letter-spacing:.06em;text-transform:none}
+@media (max-width:900px){.revs{grid-template-columns:1fr}}
+
+/* gift */
+.gift{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center;background:var(--paper);border:1px solid var(--line2);border-radius:12px;padding:clamp(28px,4vw,56px)}
+.gift h2{font-size:clamp(34px,3.6vw,52px)}
+.gift p{color:var(--body);margin-top:14px;max-width:38em}
+@media (max-width:820px){.gift{grid-template-columns:1fr}}
+
+/* faq */
+.faq-wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+.faq{border-top:1px solid var(--line2)}
+.faq details{border-bottom:1px solid var(--line2)}
+.faq summary{font-size:17px}
+.faq details p{color:var(--body);padding:0 0 20px;max-width:46em}
+@media (max-width:820px){.faq-wrap{grid-template-columns:1fr}}
 
 /* booking */
 .dark{background:var(--ink);color:var(--ivory)}
-.book{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,96px);align-items:center}
-.book h2{font-size:clamp(52px,6vw,88px)}
+.book{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,96px);align-items:start}
+.book h2{font-size:clamp(46px,5.4vw,80px)}
 .book h2 em{color:var(--blush)}
-.book p{color:#D9CFC5;max-width:30em;margin-top:24px;font-size:clamp(17px,1.4vw,19px)}
-.book .btn{margin-top:32px;background:var(--ivory);color:var(--ink);min-height:58px}
-.book .btn:hover{background:var(--blush)}
-dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
-dl div{border-top:1px solid #4A403A;padding-top:18px}
+.book .lead{color:#D9CFC5;max-width:32em;margin-top:18px}
+form.bf{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.bf label{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#BBAC9F;font-weight:400}
+.bf label.full{grid-column:1 / -1}
+.bf input,.bf select{height:52px;border-radius:10px;border:1px solid #5A4E48;background:#352E2B;color:var(--ivory);font:400 16px var(--sans);padding:0 14px;letter-spacing:0;text-transform:none;width:100%}
+.bf input:focus,.bf select:focus{outline:2px solid var(--blush);outline-offset:1px}
+.bf .btn{grid-column:1 / -1;background:var(--ivory);color:var(--ink);min-height:56px;margin-top:6px}
+.bf .btn:hover{background:var(--blush)}
+.bf small{grid-column:1 / -1;color:#BBAC9F;font-size:13px}
+dl.ct{margin:0;display:grid;grid-template-columns:1fr;gap:26px}
+dl.ct div{border-top:1px solid #4A403A;padding-top:16px}
 dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#BBAC9F;font-weight:400}
-dd{margin:8px 0 0;font-family:var(--serif);font-size:24px;overflow-wrap:anywhere}
+dd{margin:6px 0 0;font-family:var(--serif);font-size:24px;overflow-wrap:anywhere}
+dd a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+dd a:hover{color:var(--blush)}
+dd small{display:block;font-family:var(--sans);font-size:14px;color:#BBAC9F;margin-top:4px}
 @media (max-width:820px){.book{grid-template-columns:1fr}}
-@media (max-width:420px){dl{grid-template-columns:1fr}}
-dd a,footer a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
-dd a:hover,footer a:hover{color:var(--blush)}
+@media (max-width:480px){form.bf{grid-template-columns:1fr}}
+
 footer{background:var(--ink);color:#BBAC9F;border-top:1px solid #3D3531;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:36px}
-footer .brand span{color:var(--ivory);font-size:24px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-block:32px}
+footer a{color:inherit} footer a:hover{color:var(--blush)}
+.lockup{display:flex;flex-direction:column;gap:12px}
+.lockup .wm{font-size:24px;padding-left:0;color:var(--ivory)}
+.lockup .wm-rule{width:44px;background:var(--blush)}
+.foot-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
+@media (max-width:640px){.foot-meta{align-items:flex-start;text-align:left}}
+
+/* mobile sticky booking */
+.sticky-wa{display:none}
+@media (max-width:820px){
+  .sticky-wa{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(246,241,235,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .sticky-wa a{flex:1;min-height:50px}
+  body{padding-bottom:76px}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Oksaesthetic">
-      <span class="wm">OKSAESTHETIC</span>
-      <span class="wm-rule" aria-hidden="true"></span>
-    </a>
+    <a class="brand" href="#top" aria-label="Oksaesthetic"><span class="wm">OKSAESTHETIC</span><span class="wm-rule" aria-hidden="true"></span></a>
     <nav class="links" aria-label="Main">
       <a href="#services" data-i="nav.services"></a>
-      <a href="#approach" data-i="nav.approach"></a>
       <a href="#about" data-i="nav.about"></a>
       <a href="#works" data-i="nav.works"></a>
-      <a href="#news" data-i="nav.news"></a>
+      <a href="#studio" data-i="nav.studio"></a>
+      <a href="#reviews" data-i="nav.reviews"></a>
       <a href="#booking" data-i="nav.contacts"></a>
     </nav>
     <div class="right">
       <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" data-lang="EN">EN</button>
         <button type="button" id="lang-es" data-lang="ES">ES</button>
         <button type="button" id="lang-ru" data-lang="RU">RU</button>
-        <button type="button" id="lang-en" data-lang="EN">EN</button>
       </div>
       <a class="btn btn-clay" href="#booking" data-i="nav.book"></a>
     </div>
@@ -249,265 +269,470 @@ footer .brand span{color:var(--ivory);font-size:24px}
 <main id="top">
   <div class="wrap hero">
     <div>
-      <div class="eyebrow" data-i="hero.eyebrow"></div>
-      <h1><span data-i="hero.title1"></span> <em data-i="hero.titleEm"></em></h1>
-      <p data-i="hero.sub"></p>
+      <div class="eyebrow">Costa Adeje · Tenerife</div>
+      <h1><span data-i="hero.t1"></span> <em data-i="hero.t2"></em></h1>
+      <p class="lead" data-i="hero.sub"></p>
       <div class="ctas">
         <a class="btn btn-dark" href="#booking" data-i="hero.cta1"></a>
         <a class="btn btn-line" href="#services" data-i="hero.cta2"></a>
       </div>
+      <ul class="trust" id="trust"></ul>
     </div>
-    <img class="arch" src="hero3.jpg" alt="Oksaesthetic" width="560" height="600">
+    <img class="portrait" src="oksana-portrait.webp" alt="" data-alt="alt.portrait" width="1086" height="1448" fetchpriority="high">
   </div>
 
   <section id="approach" class="sand">
-    <div class="wrap">
-      <div class="phil-top">
+    <div class="wrap phil">
+      <img class="phil-img" src="oksana-art.webp" alt="" data-alt="alt.art" width="560" height="600" loading="lazy">
+      <div class="phil-txt">
+        <div class="eyebrow" data-i="phil.eyebrow"></div>
         <h2 class="h2" data-i="phil.title"></h2>
         <p data-i="phil.text"></p>
+        <div class="pillars" id="pillars"></div>
       </div>
-      <div class="pillars" id="pillars"></div>
-    </div>
-  </section>
-
-  <section id="studio">
-    <div class="wrap">
-      <div class="svc-head">
-        <div><div class="eyebrow" data-i="studio.eyebrow"></div><h2 data-i="studio.title"></h2></div>
-        <p data-i="studio.sub"></p>
-      </div>
-      <div class="studio-grid" id="studio-grid"></div>
-      <div class="studio-feats" id="studio-feats"></div>
     </div>
   </section>
 
   <section id="services">
     <div class="wrap">
-      <div class="svc-head">
-        <div><div class="eyebrow" data-i="svc.eyebrow"></div><h2 data-i="svc.title"></h2></div>
+      <div class="sec-head">
+        <div><div class="eyebrow" data-i="svc.eyebrow"></div><h2 class="h2" data-i="svc.title"></h2></div>
         <p data-i="svc.sub"></p>
       </div>
       <div class="cards" id="cards"></div>
+      <div class="cards2" id="cards2"></div>
+      <p class="svc-note" data-i="svc.note"></p>
     </div>
   </section>
 
-  <section class="sand">
-    <div class="wrap proc">
-      <h2 class="h2" data-i="proc.title"></h2>
-      <div id="steps"></div>
-    </div>
-  </section>
-
-  <section id="about">
+  <section id="about" class="sand">
     <div class="wrap about">
-      <img class="master" src="master.jpg" alt="Oksaesthetic" width="960" height="1280">
+      <img class="about-img" src="oksana-about.webp" alt="" data-alt="alt.about" width="960" height="1280" loading="lazy">
       <div class="about-txt">
         <div class="eyebrow" data-i="about.eyebrow"></div>
         <h2 class="h2" data-i="about.title"></h2>
-        <p data-i="about.text"></p>
-        <blockquote data-i="about.quote"></blockquote>
+        <p data-i="about.p1"></p>
+        <p data-i="about.p2"></p>
+        <details class="creds"><summary><span data-i="about.credsTitle"></span><i aria-hidden="true"></i></summary><ul id="creds"></ul></details>
       </div>
     </div>
   </section>
 
-  <section id="works" class="sand">
+  <section id="works">
     <div class="wrap">
-      <div class="svc-head">
-        <div><div class="eyebrow" data-i="works.eyebrow"></div><h2 data-i="works.title"></h2></div>
+      <div class="sec-head">
+        <div><div class="eyebrow" data-i="works.eyebrow"></div><h2 class="h2" data-i="works.title"></h2></div>
         <p data-i="works.sub"></p>
       </div>
       <div class="works" id="works-grid"></div>
     </div>
   </section>
 
-  <section id="news">
+  <section id="brands" class="sand">
     <div class="wrap">
-      <div class="svc-head">
-        <div><div class="eyebrow" data-i="news.eyebrow"></div><h2 data-i="news.title"></h2></div>
-        <p data-i="news.sub"></p>
+      <div class="sec-head">
+        <div><div class="eyebrow" data-i="brands.eyebrow"></div><h2 class="h2" data-i="brands.title"></h2></div>
+        <p data-i="brands.sub"></p>
       </div>
-      <div class="posts" id="posts"></div>
-      <div class="news-foot"><a class="btn btn-line" href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener" data-i="news.follow"></a></div>
+      <ul class="brand-list"><li>Natura Bissé</li><li>Ekseption</li><li>Christina</li><li>Mediderma</li><li>PRX-T33</li><li>Endocare</li></ul>
+      <div class="nb">
+        <img src="natura-bisse.webp" alt="" data-alt="alt.nb" width="1536" height="1024" loading="lazy">
+        <div class="nb-txt">
+          <div class="eyebrow">Premium · Barcelona</div>
+          <h3>Natura Bissé</h3>
+          <p data-i="nb.text"></p>
+          <ul id="nb-list"></ul>
+          <a class="btn btn-clay" id="nb-book" target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c0 3.4 2.9 6.3 6.3 6.4l1.2-1.4-1.8-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-1.8z"/></svg><span data-i="nb.cta"></span></a>
+        </div>
+      </div>
+      <p class="disclaim" data-i="brands.note"></p>
     </div>
   </section>
 
-  <section class="sand">
+  <section id="studio">
     <div class="wrap">
-      <div class="rev-head">
+      <div class="sec-head">
+        <div><div class="eyebrow" data-i="studio.eyebrow"></div><h2 class="h2" data-i="studio.title"></h2></div>
+        <p data-i="studio.sub"></p>
+      </div>
+      <div class="studio-grid">
+        <figure class="shot s1"><img src="studio-cabin.webp" alt="" data-alt="alt.cabin" width="1158" height="1359" loading="lazy"></figure>
+        <figure class="shot s2"><img src="studio-lounge.webp" alt="" data-alt="alt.lounge" width="1050" height="1400" loading="lazy" style="object-position:50% 62%"></figure>
+        <figure class="shot s3"><img src="natura-bisse.webp" alt="" data-alt="alt.nb" width="1536" height="1024" loading="lazy" style="object-position:55% 60%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="sand">
+    <div class="wrap">
+      <div class="sec-head">
         <h2 class="h2" data-i="rev.title"></h2>
-        <a class="rev-sum" id="rev-sum" href="https://share.google/blsX4wNHZhYPYaRaI" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><span data-i="rev.summary"></span><span aria-hidden="true">↗</span></a>
+        <a class="rev-sum" href="https://share.google/blsX4wNHZhYPYaRaI" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><span data-i="rev.summary"></span><span aria-hidden="true">↗</span></a>
       </div>
       <div class="revs" id="revs"></div>
+    </div>
+  </section>
+
+  <section id="gift">
+    <div class="wrap">
+      <div class="gift">
+        <div>
+          <div class="eyebrow" data-i="gift.eyebrow"></div>
+          <h2 data-i="gift.title" style="margin-top:12px"></h2>
+          <p data-i="gift.text"></p>
+        </div>
+        <a class="btn btn-clay" id="gift-book" target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c0 3.4 2.9 6.3 6.3 6.4l1.2-1.4-1.8-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-1.8z"/></svg><span data-i="gift.cta"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sand">
+    <div class="wrap faq-wrap">
+      <div><div class="eyebrow" data-i="faq.eyebrow"></div><h2 class="h2" data-i="faq.title" style="margin-top:12px"></h2></div>
+      <div class="faq" id="faq-list"></div>
     </div>
   </section>
 
   <section id="booking" class="dark">
     <div class="wrap book">
       <div>
-        <h2><span data-i="book.title1"></span> <em data-i="book.titleEm"></em></h2>
-        <p data-i="book.sub"></p>
-        <a class="btn" href="https://wa.me/34603304615" target="_blank" rel="noopener" data-i="book.cta"></a>
+        <h2><span data-i="book.t1"></span> <em data-i="book.t2"></em></h2>
+        <p class="lead" data-i="book.sub"></p>
+        <form class="bf" id="bf" novalidate>
+          <label><span data-i="form.name"></span><input id="f-name" name="name" type="text" autocomplete="given-name" required></label>
+          <label><span data-i="form.date"></span><input id="f-date" name="date" type="date"></label>
+          <label class="full"><span data-i="form.service"></span><select id="f-service" name="service"></select></label>
+          <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c0 3.4 2.9 6.3 6.3 6.4l1.2-1.4-1.8-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-1.8z"/></svg><span data-i="form.send"></span></button>
+          <small id="f-hint" data-i="form.hint"></small>
+        </form>
       </div>
-      <dl id="contacts"></dl>
+      <dl class="ct" id="contacts"></dl>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="lockup">
-      <span class="wm">OKSAESTHETIC</span>
-      <span class="wm-rule" aria-hidden="true"></span>
-      <span class="sub">SKIN · BROWS · LASER</span>
-    </div>
+    <div class="lockup"><span class="wm">OKSAESTHETIC</span><span class="wm-rule" aria-hidden="true"></span></div>
     <div class="foot-meta">
-      <a href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener">@oksaesthetic</a>
+      <span><a href="https://wa.me/34603304615" target="_blank" rel="noopener">WhatsApp +34 603 304 615</a> · <a href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener">Instagram @oksaesthetic</a></span>
       <span data-i="footer"></span>
     </div>
   </div>
 </footer>
 
+<div class="sticky-wa"><a class="btn btn-clay" id="sticky-book" target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c0 3.4 2.9 6.3 6.3 6.4l1.2-1.4-1.8-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-1.8z"/></svg><span data-i="sticky"></span></a></div>
 <script>
-var REVIEWS = [{"lang": "ru", "name": "Mariana L.", "text": "Оксана очень приятная девушка с невероятными ручками. Два часа я чувствовала себя как в спа салоне. Прекрасный массаж лица с уходом. Вышла как новорожденная! Спасибо огромное!"}, {"lang": "en", "name": "Oana D.", "text": "This salon improved my skin condition from just one visit. I had a complete facial treatment with peeling and masks. I came with clogged and enlarged pores and left with flawless skin. I totally recommend for personalised beauty treatments in Tenerife. This level of quality is hard to find here. This is now my go to clinic"}, {"lang": "en", "name": "", "text": "I cannot recommend Oksana Beauty Tenerife highly enough! The permanent makeup I had done—eyes, eyebrows, and lips—has truly changed my life and my confidence. […] Oksana is incredibly professional, deeply knowledgeable, and a true perfectionist in everything she does."}, {"lang": "ru", "name": "Marina S.", "text": "Оксана отличный специалист с огромным опытом, перманент делает очень аккуратно и профессионально, я осталась очень довольна. […]"}];
+var WA = "https://wa.me/34603304615";
+var MAP = "https://share.google/blsX4wNHZhYPYaRaI";
+function L(ru, es, en){ return {RU: ru, ES: es, EN: en}; }
+function R(name, note, price, from){ return {n: name, d: note, p: price, f: !!from}; }
+var CONSULT = L("Консультация", "Consulta", "Consultation");
+
+/* ---------- services & prices ---------- */
+var SERVICES = [
+ {key:"cosm", media:'<div class="media"><img src="skin-facial.webp" alt="" loading="lazy" style="object-position:50% 68%"></div>',
+  title:L("Профессиональная косметология","Cosmetología profesional","Professional cosmetology"),
+  desc:L("Индивидуальные решения для здоровья, красоты и молодости вашей кожи.","Soluciones personalizadas para la salud, la belleza y la juventud de tu piel.","Personalised solutions for healthy, beautiful, youthful skin."),
+  groups:[
+   {h:L("Консультации","Consultas","Consultations"), rows:[
+     R(L("Консультация косметолога","Consulta de cosmetología","Skin consultation"), L("оценка кожи и рекомендации по процедурам","valoración de la piel y recomendación de tratamientos","skin assessment and treatment recommendations"), "20"),
+     R(L("Персональный подбор домашнего ухода","Rutina personalizada de cuidado en casa","Personalised home-care plan"), L("расширенная консультация: разбор вашей косметики, подбор средств и программа утреннего и вечернего ухода","consulta ampliada: revisión de tus productos, selección de cosméticos y rutina de mañana y noche","extended consultation: review of your products, product selection and a morning and evening routine"), "50")]},
+   {h:L("Уходы за лицом","Tratamientos faciales","Facial treatments"), rows:[
+     R(L("Глубокая чистка лица","Limpieza facial profunda","Deep facial cleansing"), null, "60"),
+     R(L("Чистка проблемной кожи","Limpieza para piel con imperfecciones","Cleansing for blemish-prone skin"), null, "70"),
+     R(L("Интенсивное увлажнение и восстановление","Hidratación intensa y reparación","Intensive hydration & repair"), null, "70"),
+     R(L("Антивозрастной уход","Tratamiento antiedad","Anti-ageing treatment"), null, "70"),
+     R(L("Персонализированный комплексный уход","Tratamiento integral personalizado","Personalised signature treatment"), L("90 минут","90 minutos","90 minutes"), "95")]},
+   {h:L("Премиальные уходы Natura Bissé","Tratamientos premium Natura Bissé","Natura Bissé premium treatments"), rows:"NB"},
+   {h:L("Аппаратная косметология","Aparatología","Device treatments"), rows:[
+     R(L("Мезопорация","Mesoporación","Mesoporation"), L("безинъекционная доставка активных компонентов","aporte de activos sin agujas","needle-free delivery of active ingredients"), "70"),
+     R(L("Микронидлинг","Microneedling","Microneedling"), L("стимуляция обновления кожи","estimula la renovación de la piel","stimulates skin renewal"), "75")]},
+   {h:L("Пилинги и ревитализация","Peelings y revitalización","Peels & revitalisation"), rows:[
+     R(L("Химические пилинги","Peelings químicos","Chemical peels"), L("индивидуальный подбор кислот","ácidos elegidos para tu piel","acids selected for your skin"), "50", 1),
+     R(L("PRX-T33","PRX-T33","PRX-T33"), L("безинъекционная ревитализация кожи","revitalización de la piel sin agujas","needle-free skin revitalisation"), "80"),
+     R(L("Дополнительный пилинг","Peeling adicional","Add-on peel"), L("к основной процедуре, при необходимости","junto al tratamiento principal, si hace falta","with your main treatment, if needed"), "15")]}]},
+ {key:"pmu", media:'<div class="media duo"><div><img src="pmu-lips.webp" alt="" loading="lazy"></div><div><img src="pmu-brows.webp" alt="" loading="lazy"></div></div>',
+  title:L("Перманентный макияж","Micropigmentación","Permanent makeup"),
+  desc:L("Естественный результат, который подчёркивает, а не меняет.","Un resultado natural que realza, sin cambiar quién eres.","A natural result that enhances rather than changes."),
+  groups:[{h:null, rows:[
+     R(CONSULT, null, "20"),
+     R(L("Пудровые брови","Cejas powder","Powder brows"), null, "250"),
+     R(L("Перманент губ","Micropigmentación de labios","Lip blush"), null, "250"),
+     R(L("Межресничное пространство","Eyeliner entre pestañas","Lash-line enhancement"), null, "150–170"),
+     R(L("Стрелки","Eyeliner","Eyeliner"), null, "220–250"),
+     R(L("Обновление перманента","Renovación de la micropigmentación","Permanent makeup refresh"), null, "180")]}]},
+ {key:"laser", media:'',
+  title:L("Лазерная эпиляция","Depilación láser","Laser hair removal"),
+  desc:L("Индивидуальный подбор параметров под ваш тип кожи и волос.","Parámetros ajustados a tu tipo de piel y de vello.","Settings adjusted to your skin and hair type."),
+  groups:[{h:null, rows:[
+     R(CONSULT, null, "20"),
+     R(L("Бикини (классика)","Zona bikini (clásica)","Bikini line (classic)"), null, "50"),
+     R(L("Подмышки","Axilas","Underarms"), null, "30"),
+     R(L("Ноги полностью","Piernas completas","Full legs"), null, "70"),
+     R(L("Ноги до колена","Medias piernas","Lower legs"), null, "45"),
+     R(L("Руки полностью","Brazos completos","Full arms"), null, "45"),
+     R(L("Руки наполовину","Medios brazos","Half arms"), null, "35"),
+     R(L("Лицо","Zona facial","Face"), null, "20", 1)]},
+   {h:L("Комплексы","Packs","Packages"), rows:[
+     R(L("Бикини + подмышки","Bikini + axilas","Bikini + underarms"), null, "60"),
+     R(L("Бикини + ноги","Bikini + piernas","Bikini + legs"), null, "110"),
+     R(L("Бикини + ноги + подмышки","Bikini + piernas + axilas","Bikini + legs + underarms"), null, "125"),
+     R(L("Бикини + ноги до колена","Bikini + medias piernas","Bikini + lower legs"), null, "80"),
+     R(L("Бикини + ноги до колена + подмышки","Bikini + medias piernas + axilas","Bikini + lower legs + underarms"), null, "95"),
+     R(L("Бикини + ноги + руки + подмышки","Bikini + piernas + brazos + axilas","Bikini + legs + arms + underarms"), null, "155")]}]},
+ {key:"removal", small:1,
+  title:L("Удаление перманента и татуировок","Eliminación de micropigmentación y tatuajes","Permanent makeup & tattoo removal"),
+  desc:L("Метод и количество сеансов подбираются после осмотра.","El método y el número de sesiones se eligen tras valorar la zona.","The method and number of sessions are chosen after an assessment."),
+  groups:[{h:null, rows:[
+     R(CONSULT, null, "20"),
+     R(L("Лазерное удаление перманента","Eliminación con láser","Laser removal"), null, "50"),
+     R(L("Удаление ремувером","Eliminación con removedor","Remover treatment"), null, "50"),
+     R(L("Лазер + ремувер","Láser + removedor","Laser + remover"), null, "70"),
+     R(L("Удаление татуировки","Eliminación de tatuajes","Tattoo removal"), null, "40", 1)]}]},
+ {key:"extra", small:1,
+  title:L("Дополнительные услуги","Servicios adicionales","Additional services"),
+  desc:L("Брови и восковая депиляция.","Cejas y depilación con cera.","Brows and waxing."),
+  groups:[{h:null, rows:[
+     R(L("Коррекция и окрашивание бровей","Diseño y tinte de cejas","Brow shaping & tint"), null, "25"),
+     R(L("Воск: бикини","Cera: bikini","Waxing: bikini"), null, "30"),
+     R(L("Воск: подмышки","Cera: axilas","Waxing: underarms"), null, "20"),
+     R(L("Воск: ноги полностью","Cera: piernas completas","Waxing: full legs"), null, "30"),
+     R(L("Воск: ноги до колена","Cera: medias piernas","Waxing: lower legs"), null, "20"),
+     R(L("Воск: лицо","Cera: facial","Waxing: face"), null, "5", 1)]}]}
+];
+var NB = [
+  R(L("C+C Vitamin","C+C Vitamin","C+C Vitamin"), L("антиоксидантный уход для сияния и увлажнения кожи","tratamiento antioxidante para luminosidad e hidratación","antioxidant treatment for radiance and hydration"), "70"),
+  R(L("NB·Ceutical","NB·Ceutical","NB·Ceutical"), L("восстановление и комфорт чувствительной кожи","reparación y confort para la piel sensible","repair and comfort for sensitive skin"), "70"),
+  R(L("3D Collagen","3D Collagen","3D Collagen"), L("интенсивный антивозрастной уход для упругости и эластичности","tratamiento antiedad intensivo para firmeza y elasticidad","intensive anti-ageing treatment for firmness and elasticity"), "80")];
+
+var REVIEWS = [
+ {lang:"ru", name:"Mariana L.", text:"Оксана очень приятная девушка с невероятными ручками. Два часа я чувствовала себя как в спа салоне. Прекрасный массаж лица с уходом. Вышла как новорожденная! Спасибо огромное!"},
+ {lang:"en", name:"Oana D.", text:"This salon improved my skin condition from just one visit. I had a complete facial treatment with peeling and masks. I came with clogged and enlarged pores and left with flawless skin. I totally recommend for personalised beauty treatments in Tenerife. This level of quality is hard to find here. This is now my go to clinic"},
+ {lang:"en", name:"", text:"I cannot recommend Oksana Beauty Tenerife highly enough! The permanent makeup I had done—eyes, eyebrows, and lips—has truly changed my life and my confidence. […] Oksana is incredibly professional, deeply knowledgeable, and a true perfectionist in everything she does."},
+ {lang:"ru", name:"Marina S.", text:"Оксана отличный специалист с огромным опытом, перманент делает очень аккуратно и профессионально, я осталась очень довольна. […]"}];
+
+/* ---------- copy ---------- */
 var COPY = {
-  RU: {
-    nav:{services:"Услуги",approach:"Подход",about:"О мастере",works:"Работы",news:"Новости",contacts:"Контакты",book:"Записаться"},
-    hero:{eyebrow:"Кожа · Перманентный макияж · Лазер",title1:"Эстетика,",titleEm:"продуманная лично для вас",
-      sub:"Камерная студия, где каждую процедуру проводит один мастер — от первой консультации до результата. Бережные настройки, честные сроки и уход, созданный для вашей кожи.",
-      cta1:"Записаться на консультацию",cta2:"Смотреть услуги"},
-    photo:{hero:"[ФОТО · ГЛАВНЫЙ ЭКРАН]",service:"[ФОТО ПРОЦЕДУРЫ]",master:"[ФОТО МАСТЕРА]"},
-    phil:{title:"Меньше обещаний — больше внимания",
-      text:"До начала курса вы знаете реалистичное количество сеансов и стоимость. Никаких навязанных пакетов — только план, который действительно нужен вашей коже.",
-      pillars:[{title:"Один мастер",text:"Вас ведёт один специалист — на каждом визите и на каждом этапе."},
-        {title:"Приватность",text:"Один кабинет, без очередей и посторонних. Спокойно и комфортно."},
-        {title:"Честный план",text:"Реалистичные сроки и цена до оплаты. Бережные настройки аппаратов."}]},
-    svc:{eyebrow:"Что мы делаем",title:"Услуги и цены",sub:"Три направления, одна философия: естественный результат и здоровье кожи на первом месте.",from:"от",cta:"Записаться в WhatsApp",show:"Все цены",hide:"Свернуть",pmuLips:"Перманент губ",pmuBrows:"Пудровые брови",
-      items:[{"title": "Уход за лицом", "desc": "Процедуры для здоровья, ровного тона и гладкой текстуры кожи.", "groups": [{"h": "", "rows": [["Консультация", 20], ["Глубокая чистка лица", 60], ["Восстанавливающая и ревитализирующая процедура", 70], ["Антивозрастной уход", 70], ["Мезопорация", 70, false, "безынъекционная доставка активных компонентов"], ["Индивидуальный уход для кожи лица", 95], ["Азелаиновый пилинг", 50], ["PRX-T33", 80, false, "биоревитализирующий пилинг"], ["Микронидлинг", 75, false, "фракционная мезотерапия"], ["Дополнительный пилинг", 15, false, "к процедуре"]]}]}, {"title": "Перманентный макияж", "desc": "Естественный результат, который подчёркивает, а не меняет.", "groups": [{"h": "", "rows": [["Консультация", 20], ["Пудровые брови", 250], ["Перманентный макияж губ", 250], ["Межресничная стрелка", 150], ["Классическая стрелка", 220], ["Коррекция", 100, false, "до 3 месяцев"], ["Обновление цвета", 180, false, "через 1–3 года"], ["Удаление перманента лазером", 50, false, "цена за зону"]]}]}, {"title": "Лазерная эпиляция", "desc": "Современный лазер с мягкими, безопасными настройками.", "groups": [{"h": "", "rows": [["Консультация", 20], ["Зона бикини (классика)", 50], ["Полные ноги", 70], ["Нижняя часть ног", 45], ["Полные руки", 45], ["Половина рук (предплечья)", 35], ["Подмышечные впадины", 30], ["Область лица", 20, true]]}, {"h": "Комплекты", "rows": [["Бикини + ноги + подмышки", 125], ["Бикини + подмышки", 60], ["Бикини + подмышки + ноги + руки", 155], ["Бикини + нижняя часть ног", 80], ["Бикини + нижняя часть ног + подмышки", 95], ["Бикини + ноги", 110]]}]}]},
-    proc:{title:"Как проходит визит",steps:[{title:"Консультация",text:"Обсуждаем задачи кожи и ваши ожидания, подбираем подходящую процедуру."},
-      {title:"Персональный план",text:"Количество сеансов, интервалы и стоимость — всё известно заранее."},
-      {title:"Процедура и уход",text:"Проводим процедуру и даём рекомендации по домашнему уходу."}]},
-    about:{eyebrow:"О мастере",title:"Привет, я [ИМЯ]",text:"[Пара предложений о себе: опыт, обучение и сертификаты, почему вы выбрали эстетику и что для вас важно в работе с клиентом.]",
-      quote:"«Я хочу, чтобы вы уходили не просто красивой — а уверенной в своей коже.»"},
-    rev:{title:"Отзывы клиентов",summary:"5,0 · 6 отзывов в Google",link:"Отзыв в Google",anon:"Клиентка"},
-    book:{title1:"Готовы",titleEm:"начать?",sub:"Запишитесь на консультацию — подберём процедуру и составим план под вашу кожу.",cta:"Записаться в WhatsApp",
-      contacts:[["Адрес","Открыть на карте","https://share.google/blsX4wNHZhYPYaRaI"],["WhatsApp","Написать в WhatsApp","https://wa.me/34603304615"],["Instagram","@oksaesthetic"],["Часы работы","[Пн–Сб, 10–19]"]]},
-    works:{eyebrow:"Портфолио",title:"Мои работы",sub:"Реальные результаты клиенток студии.",facial:"Уход за лицом",more:"Больше работ в Instagram"},
-    news:{eyebrow:"Журнал",title:"Новости красоты",sub:"Тренды, советы по уходу и новости студии.",follow:"Больше новостей в Instagram",
-      posts:[{tag:"Перманент",title:"Первые 10 дней после перманента",text:"Что нормально, чего избегать и почему цвет сначала кажется ярче. Памятка по уходу для стойкого результата."},
-        {tag:"Кожа",title:"Осень — лучший сезон для пилингов",text:"Меньше солнца — меньше риск пигментации. Рассказываем, как подготовить кожу и сколько обычно нужно процедур."},
-        {tag:"Лазер",title:"Лазерная эпиляция: мифы и правда",text:"Больно ли? Можно ли летом? Почему нужно несколько процедур? Понятные ответы до начала курса."}]},
-    studio:{eyebrow:"Студия",title:"Пространство, где можно выдохнуть",sub:"Отдельный кабинет, тёплый свет и профессиональная косметика. Здесь нет спешки и очередей — только вы и ваша процедура.",
-      caps:["Кабинет","Зона ожидания","Косметика","Студия"],
-      feats:[{title:"Отдельный кабинет",text:"Ваше время только ваше: без посторонних и шума."},
-        {title:"Профессиональная косметика",text:"Работаем с профессиональной косметикой Ekseption и NeoStrata."},
-        {title:"Зона ожидания",text:"Тихий уголок, чтобы прийти заранее и отдохнуть."}]},
-    footer:"© 2026 Oksaesthetic. Все права защищены."
-  },
-  ES: {
-    nav:{services:"Servicios",approach:"Enfoque",about:"Sobre mí",works:"Trabajos",news:"Novedades",contacts:"Contacto",book:"Reservar"},
-    hero:{eyebrow:"Piel · Micropigmentación · Láser",title1:"Estética,",titleEm:"pensada solo para ti",
-      sub:"Un estudio íntimo donde una sola especialista realiza cada tratamiento, desde la primera consulta hasta el resultado. Ajustes cuidadosos, plazos honestos y un cuidado creado para tu piel.",
-      cta1:"Reservar consulta",cta2:"Ver servicios"},
-    photo:{hero:"[FOTO · PORTADA]",service:"[FOTO DEL TRATAMIENTO]",master:"[FOTO DE LA ESPECIALISTA]"},
-    phil:{title:"Menos promesas, más atención",
-      text:"Antes de empezar sabrás el número realista de sesiones y el precio. Sin paquetes impuestos: solo el plan que tu piel realmente necesita.",
-      pillars:[{title:"Una especialista",text:"Te acompaña la misma persona en cada visita y en cada etapa."},
-        {title:"Privacidad",text:"Una sola cabina, sin esperas ni desconocidos. Calma y confort."},
-        {title:"Plan honesto",text:"Plazos y precios realistas antes de pagar. Ajustes suaves y seguros."}]},
-    svc:{eyebrow:"Lo que hacemos",title:"Servicios y precios",sub:"Tres áreas, una filosofía: resultados naturales y la salud de la piel ante todo.",from:"desde",cta:"Reservar por WhatsApp",show:"Ver todos los precios",hide:"Ver menos",pmuLips:"Labios",pmuBrows:"Cejas powder",
-      items:[{"title": "Cuidado de la piel", "desc": "Tratamientos para una piel sana, un tono uniforme y una textura suave.", "groups": [{"h": "", "rows": [["Consulta", 20], ["Limpieza facial profunda", 60], ["Tratamiento reparador y revitalizante", 70], ["Tratamiento antiedad", 70], ["Mesoporación", 70, false, "aporte de activos sin agujas"], ["Tratamiento facial personalizado", 95], ["Peeling azelaico", 50], ["PRX-T33", 80, false, "peeling biorrevitalizante"], ["Microneedling", 75, false, "mesoterapia fraccionada"], ["Peeling adicional", 15, false, "junto a otro tratamiento"]]}]}, {"title": "Micropigmentación", "desc": "Un resultado natural que realza, sin cambiar quién eres.", "groups": [{"h": "", "rows": [["Consulta", 20], ["Cejas powder", 250], ["Micropigmentación de labios", 250], ["Eyeliner entre pestañas", 150], ["Eyeliner clásico", 220], ["Retoque", 100, false, "hasta 3 meses"], ["Renovación de color", 180, false, "a los 1–3 años"], ["Eliminación de micropigmentación con láser", 50, false, "precio por zona"]]}]}, {"title": "Depilación láser", "desc": "Láser actual con ajustes suaves y seguros.", "groups": [{"h": "", "rows": [["Consulta", 20], ["Zona bikini (clásica)", 50], ["Piernas completas", 70], ["Medias piernas", 45], ["Brazos completos", 45], ["Medios brazos (antebrazos)", 35], ["Axilas", 30], ["Zona facial", 20, true]]}, {"h": "Packs", "rows": [["Bikini + piernas + axilas", 125], ["Bikini + axilas", 60], ["Bikini + axilas + piernas + brazos", 155], ["Bikini + medias piernas", 80], ["Bikini + medias piernas + axilas", 95], ["Bikini + piernas", 110]]}]}]},
-    proc:{title:"Cómo es tu visita",steps:[{title:"Consulta",text:"Hablamos de tu piel y tus expectativas y elegimos el tratamiento adecuado."},
-      {title:"Plan personal",text:"Número de sesiones, intervalos y precio: todo claro desde el principio."},
-      {title:"Tratamiento y cuidado",text:"Realizamos el tratamiento y te damos pautas para el cuidado en casa."}]},
-    about:{eyebrow:"Sobre mí",title:"Hola, soy [NOMBRE]",text:"[Un par de frases sobre ti: experiencia, formación y certificados, por qué elegiste la estética y qué valoras en el trato con cada clienta.]",
-      quote:"«Quiero que salgas no solo guapa, sino segura de tu piel.»"},
-    rev:{title:"Opiniones",summary:"5,0 · 6 reseñas en Google",link:"Reseña en Google",anon:"Clienta"},
-    book:{title1:"¿Lista para",titleEm:"empezar?",sub:"Reserva una consulta: elegiremos el tratamiento y crearemos un plan para tu piel.",cta:"Reservar por WhatsApp",
-      contacts:[["Dirección","Ver en Google Maps","https://share.google/blsX4wNHZhYPYaRaI"],["WhatsApp","Escríbenos por WhatsApp","https://wa.me/34603304615"],["Instagram","@oksaesthetic"],["Horario","[Lun–Sáb, 10–19]"]]},
-    works:{eyebrow:"Portfolio",title:"Mis trabajos",sub:"Resultados reales de clientas del estudio.",facial:"Tratamiento facial",more:"Más trabajos en Instagram"},
-    news:{eyebrow:"Journal",title:"Novedades de belleza",sub:"Tendencias, consejos de cuidado y novedades del estudio.",follow:"Más novedades en Instagram",
-      posts:[{tag:"Micropigmentación",title:"Los primeros 10 días tras la micropigmentación",text:"Qué es normal, qué evitar y por qué el color se ve más intenso al principio. Cuidados para un resultado duradero."},
-        {tag:"Piel",title:"Otoño, la mejor temporada para los peelings",text:"Menos sol significa menos riesgo de manchas. Cómo preparar la piel y cuántas sesiones suelen hacer falta."},
-        {tag:"Láser",title:"Depilación láser: mitos y realidades",text:"¿Duele? ¿Se puede en verano? ¿Por qué hacen falta varias sesiones? Respuestas claras antes de empezar."}]},
-    studio:{eyebrow:"El estudio",title:"Un espacio pensado para tu calma",sub:"Cabina privada, luz cálida y productos profesionales. Aquí no hay prisas ni esperas: solo tú y tu tratamiento.",
-      caps:["Cabina","Zona de espera","Cosmética","Estudio"],
-      feats:[{title:"Cabina privada",text:"Tu cita es solo tuya: sin miradas ni ruido."},
-        {title:"Productos profesionales",text:"Trabajamos con cosmética profesional de Ekseption y NeoStrata."},
-        {title:"Zona de espera",text:"Un rincón tranquilo para llegar con tiempo y desconectar."}]},
-    footer:"© 2026 Oksaesthetic. Todos los derechos reservados."
-  },
-  EN: {
-    nav:{services:"Services",approach:"Approach",about:"About",works:"Work",news:"News",contacts:"Contact",book:"Book now"},
-    hero:{eyebrow:"Skin · Permanent makeup · Laser",title1:"Aesthetics,",titleEm:"considered just for you",
-      sub:"An intimate studio where one specialist performs every treatment, from the first consultation to the result. Gentle settings, honest timelines and care designed around your skin.",
-      cta1:"Book a consultation",cta2:"View services"},
-    photo:{hero:"[HERO PHOTO]",service:"[TREATMENT PHOTO]",master:"[SPECIALIST PHOTO]"},
-    phil:{title:"Fewer promises, more attention",
-      text:"Before you start, you know the realistic number of sessions and the price. No pushed packages, only the plan your skin really needs.",
-      pillars:[{title:"One specialist",text:"The same person looks after you at every visit and every stage."},
-        {title:"Privacy",text:"A single treatment room, no queues, no strangers. Calm and comfortable."},
-        {title:"An honest plan",text:"Realistic timelines and pricing before you pay. Gentle, safe settings."}]},
-    svc:{eyebrow:"What we do",title:"Services & prices",sub:"Three disciplines, one philosophy: natural results and skin health come first.",from:"from",cta:"Book on WhatsApp",show:"See all prices",hide:"Show less",pmuLips:"Lips",pmuBrows:"Powder brows",
-      items:[{"title": "Skin care", "desc": "Treatments for healthy skin, an even tone and a smoother texture.", "groups": [{"h": "", "rows": [["Consultation", 20], ["Deep facial cleansing", 60], ["Restorative & revitalising treatment", 70], ["Anti-ageing treatment", 70], ["Mesoporation", 70, false, "needle-free delivery of actives"], ["Personalised facial", 95], ["Azelaic peel", 50], ["PRX-T33", 80, false, "biorevitalising peel"], ["Microneedling", 75, false, "fractional mesotherapy"], ["Add-on peel", 15, false, "with another treatment"]]}]}, {"title": "Permanent makeup", "desc": "A natural result that enhances rather than changes.", "groups": [{"h": "", "rows": [["Consultation", 20], ["Powder brows", 250], ["Lip blush", 250], ["Lash-line liner", 150], ["Classic eyeliner", 220], ["Touch-up", 100, false, "within 3 months"], ["Colour refresh", 180, false, "after 1–3 years"], ["Laser removal of permanent makeup", 50, false, "price per area"]]}]}, {"title": "Laser hair removal", "desc": "Modern laser with gentle, safe settings.", "groups": [{"h": "", "rows": [["Consultation", 20], ["Bikini line (classic)", 50], ["Full legs", 70], ["Lower legs", 45], ["Full arms", 45], ["Half arms (forearms)", 35], ["Underarms", 30], ["Face area", 20, true]]}, {"h": "Packages", "rows": [["Bikini + legs + underarms", 125], ["Bikini + underarms", 60], ["Bikini + underarms + legs + arms", 155], ["Bikini + lower legs", 80], ["Bikini + lower legs + underarms", 95], ["Bikini + legs", 110]]}]}]},
-    proc:{title:"How a visit works",steps:[{title:"Consultation",text:"We talk through your skin goals and expectations and choose the right treatment."},
-      {title:"Personal plan",text:"Number of sessions, intervals and price, all agreed up front."},
-      {title:"Treatment & aftercare",text:"We perform the treatment and give you clear guidance for home care."}]},
-    about:{eyebrow:"About",title:"Hi, I’m [NAME]",text:"[A few sentences about you: experience, training and certificates, why you chose aesthetics and what matters to you in caring for each client.]",
-      quote:"“I want you to leave not just looking beautiful, but confident in your skin.”"},
-    rev:{title:"Client reviews",summary:"5.0 · 6 reviews on Google",link:"Review on Google",anon:"Client"},
-    book:{title1:"Ready to",titleEm:"begin?",sub:"Book a consultation and we’ll choose the treatment and build a plan around your skin.",cta:"Book on WhatsApp",
-      contacts:[["Address","Open in Google Maps","https://share.google/blsX4wNHZhYPYaRaI"],["WhatsApp","Message us on WhatsApp","https://wa.me/34603304615"],["Instagram","@oksaesthetic"],["Hours","[Mon–Sat, 10–19]"]]},
-    works:{eyebrow:"Portfolio",title:"My work",sub:"Real results from studio clients.",facial:"Facial treatment",more:"More work on Instagram"},
-    news:{eyebrow:"Journal",title:"Beauty news",sub:"Trends, skincare tips and studio news.",follow:"More news on Instagram",
-      posts:[{tag:"Permanent makeup",title:"The first 10 days after permanent makeup",text:"What is normal, what to avoid and why the colour looks stronger at first. Aftercare for a lasting result."},
-        {tag:"Skin",title:"Autumn is peel season",text:"Less sun means a lower risk of pigmentation. How to prepare your skin and how many sessions it usually takes."},
-        {tag:"Laser",title:"Laser hair removal: myths and facts",text:"Does it hurt? Can you do it in summer? Why several sessions? Clear answers before you start."}]},
-    studio:{eyebrow:"The studio",title:"A space made for calm",sub:"A private treatment room, warm light and professional products. No rush and no queue: just you and your treatment.",
-      caps:["Treatment room","Waiting area","Skincare","Studio"],
-      feats:[{title:"Private room",text:"Your appointment is yours alone: no onlookers, no noise."},
-        {title:"Professional products",text:"We work with professional skincare from Ekseption and NeoStrata."},
-        {title:"Waiting area",text:"A quiet corner to arrive early and unwind."}]},
-    footer:"© 2026 Oksaesthetic. All rights reserved."
-  }
+ RU: {
+  meta:{title:"Oksaesthetic — косметология, перманентный макияж и лазер в Коста-Адехе, Тенерифе", desc:"Профессиональная косметология, перманентный макияж и лазерная эпиляция в Коста-Адехе (Тенерифе). Более 17 лет опыта, премиальная косметика и индивидуальный подход."},
+  nav:{services:"Услуги",about:"Обо мне",works:"Работы",studio:"Кабинет",reviews:"Отзывы",contacts:"Контакты",book:"Записаться"},
+  hero:{t1:"Естественная красота.",t2:"Профессиональный подход.",
+    sub:"Косметология, перманентный макияж и лазерная эпиляция. Более 17 лет профессионального опыта, современные технологии и индивидуальные решения для вашей красоты.",
+    cta1:"Записаться на процедуру",cta2:"Смотреть услуги",trust:["17+ лет опыта","Профильное образование","Премиальный уход"]},
+  alt:{portrait:"Оксана, косметолог-эстетист, в кабинете Oksaesthetic",art:"Художественный портрет Оксаны",about:"Оксана в кабинете",nb:"Профессиональная косметика Natura Bissé в кабинете",cabin:"Кабинет для процедур",lounge:"Зона ожидания"},
+  phil:{eyebrow:"Философия",title:"Красота, основанная на знаниях и опыте",
+    text:"Моя философия — сохранять вашу индивидуальность, заботиться о здоровье кожи и подчёркивать естественную красоту.",
+    pillars:[{t:"17+ лет опыта",d:"Профильное образование, многолетняя практика и постоянное повышение квалификации."},
+      {t:"Индивидуальный подход",d:"Персональный подбор процедур с учётом ваших особенностей и потребностей."},
+      {t:"Качество в каждой детали",d:"Премиальная профессиональная косметика, современные технологии, безопасность и комфорт."}]},
+  svc:{eyebrow:"Прайс",title:"Услуги и цены",sub:"Профессиональные эстетические процедуры для красоты, здоровья кожи и уверенности в себе.",
+    from:"от",show:"Все цены",hide:"Свернуть",book:"Записаться",note:"Все процедуры проводятся по предварительной записи.",
+    laserTag:"Аппарат",laserFeat:["Трёхволновая насадка","Охлаждение кожи","Индивидуальные параметры"]},
+  about:{eyebrow:"Обо мне",title:"Оксана",
+    p1:"Я — косметолог-эстетист и специалист по перманентному макияжу с более чем 17-летним опытом работы в индустрии красоты. Моё профессиональное образование получено в Латвии. Я постоянно совершенствую свои знания, изучаю современные методики и работаю с профессиональными косметическими брендами и технологиями.",
+    p2:"В своей работе я придерживаюсь индивидуального подхода. Для меня важно понять потребности каждого клиента, подобрать оптимальное решение и сохранить естественную красоту. Моя цель — помочь вам выглядеть прекрасно, оставаясь собой.",
+    credsTitle:"Образование и опыт",
+    creds:["Профильное образование в области эстетики и косметологии (Латвия)","Специализация: перманентный макияж","Более 17 лет практики в Латвии и Испании","Регулярное повышение квалификации по современным методикам"]},
+  works:{eyebrow:"Портфолио",title:"Мои работы",sub:"Реальные результаты клиенток, без искажающей ретуши.",lips:"Губы",brows:"Брови",facial:"Косметология",more:"Больше работ в Instagram"},
+  brands:{eyebrow:"Косметика",title:"Профессиональные бренды",sub:"В своей работе я использую профессиональную косметику ведущих брендов, подбирая средства индивидуально для каждой кожи.",note:"Названия брендов приведены для информации о косметике, с которой я работаю."},
+  nb:{text:"Премиальная профессиональная косметика из Барселоны. Три ухода для сияния, комфорта и упругости кожи — протокол подбирается после консультации.",cta:"Записаться на уход Natura Bissé"},
+  studio:{eyebrow:"Кабинет",title:"Пространство красоты и заботы",sub:"Современный эстетический кабинет, где профессионализм сочетается с комфортом и вниманием к каждой детали."},
+  rev:{title:"Отзывы клиентов",summary:"5,0 · все отзывы в Google",link:"Отзыв в Google",anon:"Клиентка"},
+  gift:{eyebrow:"Подарок",title:"Подарочные сертификаты",text:"Подарите близким время для себя, профессиональный уход и заботу о красоте. Сертификат — на выбранную сумму или процедуру.",cta:"Заказать сертификат"},
+  faq:{eyebrow:"FAQ",title:"Частые вопросы",items:[
+    ["Как выбрать подходящий уход?","Начните с консультации косметолога (20 €): я оценю состояние кожи и подберу процедуры под ваши задачи. Если нужен план домашнего ухода, подойдёт расширенная консультация."],
+    ["Сколько держится перманентный макияж?","Обычно от 1 до 3 лет. Срок зависит от типа кожи, образа жизни и ухода; чтобы сохранить цвет, делают обновление перманента."],
+    ["Можно ли обновить перманент другого мастера?","Да, но сначала пришлите в WhatsApp фото без макияжа при дневном свете. Я оценю, можно ли работать поверх или лучше начать с удаления."],
+    ["Сколько процедур лазерной эпиляции нужно?","Нужен курс из нескольких процедур, потому что волосы растут циклами. Количество и интервалы обсудим на консультации — результат у всех индивидуален."],
+    ["Как проходит удаление перманента или татуировки?","Метод — лазер, ремувер или их сочетание — и количество сеансов зависят от пигмента и глубины. Обычно нужно несколько сеансов с перерывами."],
+    ["Как записаться и купить сертификат?","Все процедуры — по предварительной записи. Напишите в WhatsApp или заполните форму ниже; время подтверждается после моего ответа. Сертификат заказывается так же."]]},
+  book:{t1:"Запись",t2:"на процедуру",sub:"Напишите в WhatsApp или заполните форму — подберу удобное время. Дата считается подтверждённой только после моего ответа."},
+  form:{name:"Имя",date:"Желаемая дата (необязательно)",service:"Услуга",send:"Отправить в WhatsApp",hint:"Откроется WhatsApp с готовым сообщением.",
+    consult:"Консультация",gift:"Подарочный сертификат",other:"Другое",nameErr:"Пожалуйста, укажите имя.",
+    msg:"Здравствуйте! Меня зовут {name}. Хочу записаться: {service}.",msgDate:" Желаемая дата: {date}.",msgShort:"Здравствуйте! Хочу записаться: {service}.",msgHello:"Здравствуйте! Хочу записаться на процедуру."},
+  contacts:[["Адрес","Costa Adeje, Tenerife","Открыть на карте",MAP],["WhatsApp","+34 603 304 615","Написать",WA],["Instagram","@oksaesthetic","","https://www.instagram.com/oksaesthetic/"],["Формат","По предварительной записи","",""]],
+  sticky:"Записаться в WhatsApp",
+  footer:"© 2026 Oksaesthetic · Costa Adeje, Tenerife"
+ },
+ ES: {
+  meta:{title:"Oksaesthetic — cosmetología, micropigmentación y láser en Costa Adeje, Tenerife", desc:"Cosmetología profesional, micropigmentación y depilación láser en Costa Adeje, Tenerife. Más de 17 años de experiencia, cosmética premium y un trato personalizado."},
+  nav:{services:"Servicios",about:"Sobre mí",works:"Trabajos",studio:"Estudio",reviews:"Opiniones",contacts:"Contacto",book:"Reservar"},
+  hero:{t1:"Belleza natural.",t2:"Enfoque profesional.",
+    sub:"Cosmetología, micropigmentación y depilación láser. Más de 17 años de experiencia profesional, tecnología actual y soluciones personalizadas para tu belleza.",
+    cta1:"Reservar cita",cta2:"Ver servicios",trust:["Más de 17 años de experiencia","Formación especializada","Cuidado premium"]},
+  alt:{portrait:"Oksana, esteticista, en el estudio Oksaesthetic",art:"Retrato artístico de Oksana",about:"Oksana en el estudio",nb:"Cosmética profesional Natura Bissé en el estudio",cabin:"Cabina de tratamientos",lounge:"Zona de espera"},
+  phil:{eyebrow:"Filosofía",title:"Belleza basada en el conocimiento y la experiencia",
+    text:"Mi filosofía es preservar tu personalidad, cuidar la salud de tu piel y realzar tu belleza natural.",
+    pillars:[{t:"Más de 17 años de experiencia",d:"Formación especializada, años de práctica y actualización constante."},
+      {t:"Trato personalizado",d:"Cada tratamiento se elige según tus características y necesidades."},
+      {t:"Calidad en cada detalle",d:"Cosmética profesional premium, tecnología actual, seguridad y confort."}]},
+  svc:{eyebrow:"Tarifas",title:"Servicios y precios",sub:"Tratamientos estéticos profesionales para tu belleza, la salud de tu piel y tu confianza.",
+    from:"desde",show:"Ver todos los precios",hide:"Ver menos",book:"Reservar",note:"Todos los tratamientos se realizan con cita previa.",
+    laserTag:"Equipo",laserFeat:["Pieza de mano de triple longitud de onda","Refrigeración de la piel","Parámetros personalizados"]},
+  about:{eyebrow:"Sobre mí",title:"Oksana",
+    p1:"Soy esteticista y especialista en micropigmentación, con más de 17 años de experiencia en el sector de la belleza. Me formé profesionalmente en Letonia. Sigo ampliando mis conocimientos, aprendo técnicas actuales y trabajo con marcas y tecnologías cosméticas profesionales.",
+    p2:"Trabajo con un enfoque personalizado. Para mí es importante entender lo que necesita cada clienta, elegir la mejor solución y preservar su belleza natural. Mi objetivo es que te veas estupenda sin dejar de ser tú.",
+    credsTitle:"Formación y experiencia",
+    creds:["Formación especializada en estética y cosmetología (Letonia)","Especialización en micropigmentación","Más de 17 años de práctica en Letonia y España","Formación continua en técnicas actuales"]},
+  works:{eyebrow:"Portfolio",title:"Mis trabajos",sub:"Resultados reales de clientas, sin retoques que los distorsionen.",lips:"Labios",brows:"Cejas",facial:"Cosmetología",more:"Más trabajos en Instagram"},
+  brands:{eyebrow:"Cosmética",title:"Marcas profesionales",sub:"Trabajo con cosmética profesional de marcas líderes y elijo los productos según cada piel.",note:"Las marcas se mencionan para informar de la cosmética con la que trabajo."},
+  nb:{text:"Cosmética profesional premium de Barcelona. Tres tratamientos para la luminosidad, el confort y la firmeza de la piel; el protocolo se elige tras la consulta.",cta:"Reservar un tratamiento Natura Bissé"},
+  studio:{eyebrow:"Estudio",title:"Un espacio de belleza y cuidado",sub:"Un espacio de estética moderno donde la profesionalidad se une al confort y al cuidado de cada detalle."},
+  rev:{title:"Opiniones",summary:"5,0 · todas las reseñas en Google",link:"Reseña en Google",anon:"Clienta"},
+  gift:{eyebrow:"Regalo",title:"Tarjetas regalo",text:"Regala tiempo para uno mismo, un cuidado profesional y atención a la belleza. La tarjeta puede ser por un importe o por un tratamiento concreto.",cta:"Pedir una tarjeta regalo"},
+  faq:{eyebrow:"FAQ",title:"Preguntas frecuentes",items:[
+    ["¿Cómo elijo el tratamiento adecuado?","Empieza con una consulta de cosmetología (20 €): valoro tu piel y te recomiendo los tratamientos según tus objetivos. Si quieres una rutina para casa, elige la consulta ampliada."],
+    ["¿Cuánto dura la micropigmentación?","Normalmente de 1 a 3 años. Depende del tipo de piel, del estilo de vida y del cuidado; para mantener el color se hace una renovación."],
+    ["¿Puedes retocar la micropigmentación de otra profesional?","Sí, pero primero envíame por WhatsApp una foto sin maquillaje y con luz natural. Así valoro si se puede trabajar encima o si conviene empezar por eliminarla."],
+    ["¿Cuántas sesiones de depilación láser necesito?","Hace falta un tratamiento de varias sesiones, porque el vello crece por ciclos. El número y los intervalos los vemos en la consulta; el resultado varía en cada persona."],
+    ["¿Cómo es la eliminación de micropigmentación o tatuajes?","El método (láser, removedor o ambos) y el número de sesiones dependen del pigmento y de su profundidad. Normalmente se necesitan varias sesiones con descanso entre ellas."],
+    ["¿Cómo reservo o compro una tarjeta regalo?","Todos los tratamientos son con cita previa. Escríbeme por WhatsApp o rellena el formulario; la hora queda confirmada cuando te respondo. La tarjeta regalo se pide igual."]]},
+  book:{t1:"Reserva",t2:"tu cita",sub:"Escríbeme por WhatsApp o rellena el formulario y buscamos una hora que te venga bien. La fecha solo queda confirmada cuando te respondo."},
+  form:{name:"Nombre",date:"Fecha preferida (opcional)",service:"Servicio",send:"Enviar por WhatsApp",hint:"Se abrirá WhatsApp con el mensaje preparado.",
+    consult:"Consulta",gift:"Tarjeta regalo",other:"Otro",nameErr:"Por favor, indica tu nombre.",
+    msg:"¡Hola! Me llamo {name}. Quiero reservar: {service}.",msgDate:" Fecha preferida: {date}.",msgShort:"¡Hola! Quiero reservar: {service}.",msgHello:"¡Hola! Quiero reservar una cita."},
+  contacts:[["Dirección","Costa Adeje, Tenerife","Ver en Google Maps",MAP],["WhatsApp","+34 603 304 615","Escribir",WA],["Instagram","@oksaesthetic","","https://www.instagram.com/oksaesthetic/"],["Citas","Solo con cita previa","",""]],
+  sticky:"Reservar por WhatsApp",
+  footer:"© 2026 Oksaesthetic · Costa Adeje, Tenerife"
+ },
+ EN: {
+  meta:{title:"Oksaesthetic — Cosmetology, permanent makeup & laser in Costa Adeje, Tenerife", desc:"Professional cosmetology, permanent makeup and laser hair removal in Costa Adeje, Tenerife. 17+ years of experience, premium skincare and a personal approach."},
+  nav:{services:"Services",about:"About",works:"Work",studio:"Studio",reviews:"Reviews",contacts:"Contact",book:"Book now"},
+  hero:{t1:"Natural beauty.",t2:"A professional approach.",
+    sub:"Cosmetology, permanent makeup and laser hair removal. More than 17 years of professional experience, modern technology and personalised solutions for your beauty.",
+    cta1:"Book a treatment",cta2:"View services",trust:["17+ years of experience","Specialist training","Premium care"]},
+  alt:{portrait:"Oksana, aesthetician, in the Oksaesthetic studio",art:"Artistic portrait of Oksana",about:"Oksana in the studio",nb:"Natura Bissé professional skincare in the studio",cabin:"Treatment room",lounge:"Waiting area"},
+  phil:{eyebrow:"Philosophy",title:"Beauty built on knowledge and experience",
+    text:"My philosophy is to preserve your individuality, look after the health of your skin and bring out your natural beauty.",
+    pillars:[{t:"17+ years of experience",d:"Specialist training, years of practice and continuous professional development."},
+      {t:"A personal approach",d:"Treatments chosen for your skin, your features and your needs."},
+      {t:"Quality in every detail",d:"Premium professional skincare, modern technology, safety and comfort."}]},
+  svc:{eyebrow:"Price list",title:"Services & prices",sub:"Professional aesthetic treatments for beauty, healthy skin and confidence.",
+    from:"from",show:"See all prices",hide:"Show less",book:"Book",note:"All treatments are by appointment only.",
+    laserTag:"Device",laserFeat:["Triple-wavelength handpiece","Skin cooling","Personalised settings"]},
+  about:{eyebrow:"About me",title:"Oksana",
+    p1:"I am an aesthetician and permanent makeup specialist with more than 17 years of experience in the beauty industry. I trained professionally in Latvia. I keep developing my skills, learning modern techniques and working with professional skincare brands and technologies.",
+    p2:"I take a personal approach. It matters to me to understand what each client needs, choose the best solution and preserve their natural beauty. My aim is to help you look wonderful while staying yourself.",
+    credsTitle:"Training & experience",
+    creds:["Specialist training in aesthetics and cosmetology (Latvia)","Specialisation in permanent makeup","17+ years of practice in Latvia and Spain","Ongoing training in modern techniques"]},
+  works:{eyebrow:"Portfolio",title:"My work",sub:"Real client results, without distorting retouching.",lips:"Lips",brows:"Brows",facial:"Cosmetology",more:"More work on Instagram"},
+  brands:{eyebrow:"Skincare",title:"Professional brands",sub:"I work with professional skincare from leading brands and choose products individually for each skin.",note:"Brand names are shown to tell you which skincare I work with."},
+  nb:{text:"Premium professional skincare from Barcelona. Three treatments for radiance, comfort and firmness; the protocol is chosen after a consultation.",cta:"Book a Natura Bissé treatment"},
+  studio:{eyebrow:"Studio",title:"A Space for Beauty and Care",sub:"A modern aesthetic studio where professional expertise meets comfort and attention to every detail."},
+  rev:{title:"Client reviews",summary:"5.0 · all reviews on Google",link:"Review on Google",anon:"Client"},
+  gift:{eyebrow:"Gift",title:"Gift vouchers",text:"Give someone special time for themselves, professional care and attention to their beauty. Vouchers are available for an amount or for a chosen treatment.",cta:"Order a voucher"},
+  faq:{eyebrow:"FAQ",title:"Frequently asked questions",items:[
+    ["How do I choose the right treatment?","Start with a skin consultation (20 €): I assess your skin and recommend treatments for your goals. If you also want a home-care routine, choose the extended consultation."],
+    ["How long does permanent makeup last?","Usually 1 to 3 years. It depends on skin type, lifestyle and aftercare; a refresh keeps the colour looking its best."],
+    ["Can you refresh permanent makeup done by someone else?","Yes, but first send me a photo without makeup in daylight on WhatsApp. I'll check whether I can work over it or whether removal is the better start."],
+    ["How many laser hair removal sessions will I need?","You need a course of several sessions because hair grows in cycles. We'll agree the number and intervals at your consultation; results vary from person to person."],
+    ["How does permanent makeup or tattoo removal work?","The method (laser, remover or both) and the number of sessions depend on the pigment and its depth. Several sessions with breaks in between are usually needed."],
+    ["How do I book or buy a gift voucher?","All treatments are by appointment. Message me on WhatsApp or fill in the form below; your time is confirmed once I reply. Gift vouchers are ordered the same way."]]},
+  book:{t1:"Book",t2:"your visit",sub:"Message me on WhatsApp or fill in the form and we'll find a time that suits you. Your date is confirmed only once I reply."},
+  form:{name:"Name",date:"Preferred date (optional)",service:"Treatment",send:"Send via WhatsApp",hint:"WhatsApp will open with your message ready to send.",
+    consult:"Consultation",gift:"Gift voucher",other:"Something else",nameErr:"Please enter your name.",
+    msg:"Hello! My name is {name}. I'd like to book: {service}.",msgDate:" Preferred date: {date}.",msgShort:"Hello! I'd like to book: {service}.",msgHello:"Hello! I'd like to book an appointment."},
+  contacts:[["Address","Costa Adeje, Tenerife","Open in Google Maps",MAP],["WhatsApp","+34 603 304 615","Message",WA],["Instagram","@oksaesthetic","","https://www.instagram.com/oksaesthetic/"],["Appointments","By appointment only","",""]],
+  sticky:"Book on WhatsApp",
+  footer:"© 2026 Oksaesthetic · Costa Adeje, Tenerife"
+ }
 };
+
+/* ---------- render ---------- */
+var LANG = "EN";
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function get(o,p){return p.split(".").reduce(function(a,k){return a&&a[k];},o);}
-function render(lang){setTimeout(function(){eqCards();},0);
-  var t=COPY[lang]||COPY.ES;
-  document.documentElement.lang=lang.toLowerCase();
-  document.querySelectorAll("[data-i]").forEach(function(el){var v=get(t,el.getAttribute("data-i"));if(v!=null)el.textContent=v;});
-  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false");});
-  document.getElementById("pillars").innerHTML=t.phil.pillars.map(function(p){return '<div class="pillar"><h3>'+esc(p.title)+'</h3><p>'+esc(p.text)+'</p></div>';}).join("");
-  var PH=['<div class="ph photo"><img src="skin-facial.jpg" alt="'+esc(t.svc.items[0].title)+'" loading="lazy"></div>',
-    '<div class="ph duo"><div class="duo-cell"><i class="bg" style="background-image:url(pmu-lips2.jpg)" aria-hidden="true"></i><img src="pmu-lips2.jpg" alt="'+esc(t.svc.pmuLips)+'" loading="lazy" style="object-position:50% 50%"><span>'+esc(t.svc.pmuLips)+'</span></div><div class="duo-cell"><i class="bg" style="background-image:url(pmu-brows2.jpg)" aria-hidden="true"></i><img src="pmu-brows2.jpg" alt="'+esc(t.svc.pmuBrows)+'" loading="lazy" style="object-position:50% 50%"><span>'+esc(t.svc.pmuBrows)+'</span></div></div>',
-    '<div class="ph">'+esc(t.photo.service)+'</div>'];
-  function price(r){return '<span class="pr">'+(r[2]?'<small>'+esc(t.svc.from)+'</small> ':'')+r[1]+'&nbsp;€</span>';}
-  document.getElementById("cards").innerHTML=t.svc.items.map(function(s,k){
-    var n=0,cnt=s.groups.reduce(function(a,g){return a+g.rows.length;},0);
-    return '<article class="card">'+PH[k]+'<div class="card-in"><h3>'+esc(s.title)+'</h3><p>'+esc(s.desc)+'</p></div><ul>'+
-      s.groups.map(function(g){return (g.h?'<li class="grp'+(n>=3?' more':'')+'">'+esc(g.h)+'</li>':'')+g.rows.map(function(r){var m=(n++>=3)?' class="more"':'';return '<li'+m+'><span class="nm">'+esc(r[0])+(r[3]?'<em>'+esc(r[3])+'</em>':'')+'</span>'+price(r)+'</li>';}).join("");}).join("")+
-      '</ul>'+(cnt>3?'<button type="button" class="toggle" aria-expanded="false"><span class="c">'+esc(t.svc.show)+' · '+cnt+'</span><span class="o">'+esc(t.svc.hide)+'</span><i aria-hidden="true"></i></button>':'')+
-      '<a class="wa-link" href="https://wa.me/34603304615" target="_blank" rel="noopener">'+esc(t.svc.cta)+' ↗</a></article>';}).join("");
-  document.getElementById("steps").innerHTML=t.proc.steps.map(function(s,i){return '<div class="step"><div class="n">0'+(i+1)+'</div><div><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p></div></div>';}).join("");
-  var SH=[["studio-cabin.jpg","50% 55%"],["studio-lounge.jpg","50% 62%"],["studio-products2.jpg","50% 50%"],["studio-hall.jpg","50% 55%"]];
-  document.getElementById("studio-grid").innerHTML=SH.map(function(h,k){return '<figure class="shot s'+(k+1)+'"><img src="'+h[0]+'" alt="'+esc(t.studio.caps[k])+'" loading="lazy" style="object-position:'+h[1]+'"><span>'+esc(t.studio.caps[k])+'</span></figure>';}).join("");
-  document.getElementById("studio-feats").innerHTML=t.studio.feats.map(function(f){return '<div class="feat"><h3>'+esc(f.title)+'</h3><p>'+esc(f.text)+'</p></div>';}).join("");
-  var W=[{src:"pmu-lips2.jpg",pos:"50% 50%",label:t.svc.pmuLips},{src:"pmu-brows2.jpg",pos:"50% 50%",label:t.svc.pmuBrows},{src:"skin-facial.jpg",pos:"50% 68%",label:t.works.facial}];
-  document.getElementById("works-grid").innerHTML=W.map(function(w){return '<div class="work"><img src="'+w.src+'" alt="'+esc(w.label)+'" loading="lazy" style="object-position:'+w.pos+'"><span>'+esc(w.label)+'</span></div>';}).join("")+
-    '<a class="work work-more" href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener"><small>@oksaesthetic</small><b>'+esc(t.works.more)+' ↗</b></a>';
-  document.getElementById("posts").innerHTML=t.news.posts.map(function(n){return '<article class="post"><div class="tag">'+esc(n.tag)+'</div><h3>'+esc(n.title)+'</h3><p>'+esc(n.text)+'</p></article>';}).join("");
-  document.getElementById("revs").innerHTML=REVIEWS.map(function(r){return '<figure><div class="q" aria-hidden="true">“</div><blockquote lang="'+r.lang+'">'+esc(r.text)+'</blockquote><figcaption><span class="who">'+esc(r.name||t.rev.anon)+'<span class="stars" aria-label="5/5"> ★★★★★</span></span><a href="https://share.google/blsX4wNHZhYPYaRaI" target="_blank" rel="noopener">'+esc(t.rev.link)+' ↗</a></figcaption></figure>';}).join("");
-  document.getElementById("contacts").innerHTML=t.book.contacts.map(function(c){return '<div><dt>'+esc(c[0])+'</dt><dd>'+(c[2]?'<a href="'+c[2]+'" target="_blank" rel="noopener">'+esc(c[1])+' ↗</a>':c[1].charAt(0)==="@"?'<a href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener">'+esc(c[1])+'</a>':esc(c[1]))+'</dd></div>';}).join("");
-  try{localStorage.setItem("oks-lang-v2",lang);}catch(e){}
+function wa(text){return WA+"?text="+encodeURIComponent(text);}
+function tr(x){return (x&&typeof x==="object"&&x.RU!==undefined)?x[LANG]:x;}
+var WA_SVG='<svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c0 3.4 2.9 6.3 6.3 6.4l1.2-1.4-1.8-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-1.8z"/></svg>';
+
+function priceHtml(r,t){return '<span class="pr">'+(r.f?'<small>'+esc(t.svc.from)+'</small> ':'')+esc(r.p)+'&nbsp;€</span>';}
+function rowHtml(r,t,more){return '<li'+(more?' class="more"':'')+'><span class="nm">'+esc(tr(r.n))+(r.d?'<em>'+esc(tr(r.d))+'</em>':'')+'</span>'+priceHtml(r,t)+'</li>';}
+
+function cardHtml(s,t,limit){
+  var n=0,total=0,body='';
+  s.groups.forEach(function(g){var rows=g.rows==="NB"?NB:g.rows;total+=rows.length;});
+  var collapse=total>limit+1;
+  s.groups.forEach(function(g){
+    var rows=g.rows==="NB"?NB:g.rows;
+    if(g.h) body+='<li class="grp'+(collapse&&n>=limit?' more':'')+'">'+esc(tr(g.h))+'</li>';
+    rows.forEach(function(r){body+=rowHtml(r,t,collapse&&n>=limit);n++;});
+  });
+  var media=s.media;
+  if(s.key==="laser") media='<div class="media tech"><span>'+esc(t.svc.laserTag)+'</span><b>GSD Coolite Bolt</b><ul>'+t.svc.laserFeat.map(function(f){return '<li>· '+esc(f)+'</li>';}).join("")+'</ul></div>';
+  var title=tr(s.title);
+  return '<article class="card" data-key="'+s.key+'">'+(media||'')+'<div class="card-in"><h3>'+esc(title)+'</h3><p>'+esc(tr(s.desc))+'</p></div><ul class="pl">'+body+'</ul>'+
+    '<div class="card-act">'+(collapse?'<button type="button" class="toggle" aria-expanded="false"><span class="c">'+esc(t.svc.show)+' · '+total+'</span><span class="o">'+esc(t.svc.hide)+'</span><i aria-hidden="true"></i></button>':'')+
+    '<a class="book-link" href="'+wa(t.form.msgShort.replace("{service}",title))+'" target="_blank" rel="noopener">'+WA_SVG+esc(t.svc.book)+' ↗</a></div></article>';
 }
-var start="ES";
-try{var s=localStorage.getItem("oks-lang-v2");if(s&&COPY[s])start=s;}catch(e){}
+
+function eqCards(){
+  var g=document.getElementById("cards"); if(!g) return;
+  var ins=g.querySelectorAll(".card-in"), uls=g.querySelectorAll("ul.pl");
+  ins.forEach(function(e){e.style.minHeight="";}); uls.forEach(function(e){e.style.minHeight="";});
+  var cols=getComputedStyle(g).gridTemplateColumns.split(" ").length; if(cols<2) return;
+  var m=0; ins.forEach(function(e){m=Math.max(m,e.offsetHeight);}); ins.forEach(function(e){e.style.minHeight=m+"px";});
+  var closed=[].filter.call(uls,function(u){return !u.closest(".card").classList.contains("open");});
+  var mu=0; closed.forEach(function(u){mu=Math.max(mu,u.offsetHeight);}); closed.forEach(function(u){u.style.minHeight=mu+"px";});
+}
+
+function render(lang){
+  LANG=lang; var t=COPY[lang];
+  document.documentElement.lang=lang.toLowerCase();
+  document.title=t.meta.title;
+  var md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute("content",t.meta.desc);
+  document.querySelectorAll("[data-i]").forEach(function(el){var v=get(t,el.getAttribute("data-i"));if(typeof v==="string")el.textContent=v;});
+  document.querySelectorAll("[data-alt]").forEach(function(el){el.alt=get(t,el.getAttribute("data-alt"))||"";});
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false");});
+  document.getElementById("trust").innerHTML=t.hero.trust.map(function(x){return '<li>'+esc(x)+'</li>';}).join("");
+  document.getElementById("pillars").innerHTML=t.phil.pillars.map(function(p){return '<div class="pillar"><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p></div>';}).join("");
+  document.getElementById("cards").innerHTML=SERVICES.filter(function(s){return !s.small;}).map(function(s){return cardHtml(s,t,s.key==="cosm"?2:3);}).join("");
+  document.getElementById("cards2").innerHTML=SERVICES.filter(function(s){return s.small;}).map(function(s){return cardHtml(s,t,99);}).join("");
+  document.getElementById("creds").innerHTML=t.about.creds.map(function(c){return '<li>'+esc(c)+'</li>';}).join("");
+  var W=[["pmu-lips.webp",t.works.lips],["pmu-brows.webp",t.works.brows],["skin-facial.webp",t.works.facial,"50% 68%"]];
+  document.getElementById("works-grid").innerHTML=W.map(function(w){return '<figure class="work"><img src="'+w[0]+'" alt="'+esc(w[1])+'" loading="lazy"'+(w[2]?' style="object-position:'+w[2]+'"':'')+'><figcaption>'+esc(w[1])+'</figcaption></figure>';}).join("")+
+    '<a class="work work-more" href="https://www.instagram.com/oksaesthetic/" target="_blank" rel="noopener"><small>@oksaesthetic</small><b>'+esc(t.works.more)+' ↗</b></a>';
+  document.getElementById("nb-list").innerHTML=NB.map(function(r){return '<li><span>'+esc(tr(r.n))+'<em>'+esc(tr(r.d))+'</em></span><span class="pr">'+esc(r.p)+'&nbsp;€</span></li>';}).join("");
+  document.getElementById("nb-book").href=wa(t.form.msgShort.replace("{service}","Natura Bissé"));
+  document.getElementById("gift-book").href=wa(t.form.msgShort.replace("{service}",t.form.gift));
+  document.getElementById("sticky-book").href=wa(t.form.msgHello);
+  document.getElementById("revs").innerHTML=REVIEWS.map(function(r){return '<figure class="rev"><div class="q" aria-hidden="true">“</div><blockquote lang="'+r.lang+'">'+esc(r.text)+'</blockquote><figcaption><span>'+esc(r.name||t.rev.anon)+' <span class="stars" aria-label="5/5">★★★★★</span></span><a href="'+MAP+'" target="_blank" rel="noopener">'+esc(t.rev.link)+' ↗</a></figcaption></figure>';}).join("");
+  document.getElementById("faq-list").innerHTML=t.faq.items.map(function(q){return '<details><summary><span>'+esc(q[0])+'</span><i aria-hidden="true"></i></summary><p>'+esc(q[1])+'</p></details>';}).join("");
+  var sel=document.getElementById("f-service"), prev=sel.selectedIndex;
+  var opts=[t.form.consult].concat(SERVICES.map(function(s){return tr(s.title);})).concat(["Natura Bissé",t.form.gift,t.form.other]);
+  sel.innerHTML=opts.map(function(o){return '<option>'+esc(o)+'</option>';}).join(""); if(prev>0) sel.selectedIndex=prev;
+  document.getElementById("contacts").innerHTML=t.contacts.map(function(c){
+    var v=c[3]&&!c[2]?'<a href="'+c[3]+'" target="_blank" rel="noopener">'+esc(c[1])+'</a>':esc(c[1]);
+    return '<div><dt>'+esc(c[0])+'</dt><dd>'+v+(c[2]?'<small><a href="'+c[3]+'" target="_blank" rel="noopener">'+esc(c[2])+' ↗</a></small>':'')+'</dd></div>';}).join("");
+  try{localStorage.setItem("oks-lang-v3",lang);}catch(e){}
+  setTimeout(eqCards,0);
+}
+
+document.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest(".toggle"); if(!b) return;
+  var c=b.closest(".card"), o=c.classList.toggle("open"); b.setAttribute("aria-expanded",o?"true":"false"); eqCards();
+});
+document.getElementById("bf").addEventListener("submit",function(e){
+  e.preventDefault(); var t=COPY[LANG];
+  var name=document.getElementById("f-name"), date=document.getElementById("f-date").value, svc=document.getElementById("f-service").value;
+  if(!name.value.trim()){document.getElementById("f-hint").textContent=t.form.nameErr;name.focus();return;}
+  document.getElementById("f-hint").textContent=t.form.hint;
+  var msg=t.form.msg.replace("{name}",name.value.trim()).replace("{service}",svc);
+  if(date){var p=date.split("-");msg+=t.form.msgDate.replace("{date}",p[2]+"."+p[1]+"."+p[0]);}
+  var url=wa(msg), w=window.open(url,"_blank","noopener"); if(!w) location.href=url;
+});
+window.addEventListener("resize",eqCards);
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(eqCards);
 document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){render(b.dataset.lang);});});
-document.getElementById("cards").addEventListener("click",function(e){var b=e.target.closest(".toggle");if(!b)return;var c=b.closest(".card");var o=c.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");eqCards();});
-function eqCards(){var g=document.getElementById("cards");if(!g)return;var ins=g.querySelectorAll(".card-in");ins.forEach(function(e){e.style.minHeight="";});
-  var cols=getComputedStyle(g).gridTemplateColumns.split(" ").length;if(cols<2)return;var m=0;ins.forEach(function(e){m=Math.max(m,e.offsetHeight);});ins.forEach(function(e){e.style.minHeight=m+"px";});var uls=g.querySelectorAll(".card ul");uls.forEach(function(u){u.style.minHeight="";});var ulsClosed=[].filter.call(uls,function(u){return !u.closest(".card").classList.contains("open");});var mu=0;ulsClosed.forEach(function(u){mu=Math.max(mu,u.offsetHeight);});ulsClosed.forEach(function(u){u.style.minHeight=mu+"px";});}
-window.addEventListener("resize",eqCards);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eqCards);
-render(start);
+
+(function start(){
+  var pick=null;
+  try{var s=localStorage.getItem("oks-lang-v3"); if(s&&COPY[s]) pick=s;}catch(e){}
+  if(!pick){var ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"]);
+    for(var i=0;i<ls.length&&!pick;i++){var c=String(ls[i]).slice(0,2).toUpperCase(); if(COPY[c]) pick=c;}}
+  render(pick||"EN");
+})();
 </script>
 </body>
 </html>
