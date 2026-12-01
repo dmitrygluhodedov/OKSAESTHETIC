@@ -464,7 +464,7 @@ var SERVICES = [
      R(L("Обновление перманента","Renovación de la micropigmentación","Permanent makeup refresh"), null, "180")]}]},
  {key:"laser", media:'',
   title:L("Лазерная эпиляция","Depilación láser","Laser hair removal"),
-  desc:L("Индивидуальный подбор параметров под ваш тип кожи и волос.","Parámetros ajustados a tu tipo de piel y de vello.","Settings adjusted to your skin and hair type."),
+  desc:L("Аппарат GSD Coolite Bolt: трёхволновая насадка, охлаждение кожи и индивидуальный подбор параметров.","Equipo GSD Coolite Bolt: pieza de mano de triple longitud de onda, refrigeración de la piel y parámetros personalizados.","GSD Coolite Bolt device: triple-wavelength handpiece, skin cooling and personalised settings."),
   groups:[{h:null, rows:[
      R(CONSULT, null, "20"),
      R(L("Бикини (классика)","Zona bikini (clásica)","Bikini line (classic)"), null, "50"),
@@ -520,7 +520,7 @@ var COPY = {
   hero:{t1:"Естественная красота.",t2:"Профессиональный подход.",
     sub:"Косметология, перманентный макияж и лазерная эпиляция. Более 17 лет профессионального опыта, современные технологии и индивидуальные решения для вашей красоты.",
     cta1:"Записаться на процедуру",cta2:"Смотреть услуги",trust:["17+ лет опыта","Профильное образование","Премиальный уход"]},
-  alt:{portrait:"Оксана, косметолог-эстетист, в кабинете Oksaesthetic",art:"Художественный портрет Оксаны",about:"Оксана в кабинете",nb:"Профессиональная косметика Natura Bissé в кабинете",cabin:"Кабинет для процедур",lounge:"Зона ожидания"},
+  alt:{portrait:"Оксана, косметолог-эстетист, в кабинете Oksaesthetic",art:"Художественный портрет Оксаны",about:"Оксана в кабинете",nb:"Профессиональная косметика Natura Bissé в кабинете",cabin:"Кабинет для процедур",lounge:"Зона ожидания",laser:"Оксана проводит лазерную эпиляцию"},
   phil:{eyebrow:"Философия",title:"Красота, основанная на знаниях и опыте",
     text:"Моя философия — сохранять вашу индивидуальность, заботиться о здоровье кожи и подчёркивать естественную красоту.",
     pillars:[{t:"17+ лет опыта",d:"Профильное образование, многолетняя практика и постоянное повышение квалификации."},
@@ -561,7 +561,7 @@ var COPY = {
   hero:{t1:"Belleza natural.",t2:"Enfoque profesional.",
     sub:"Cosmetología, micropigmentación y depilación láser. Más de 17 años de experiencia profesional, tecnología actual y soluciones personalizadas para tu belleza.",
     cta1:"Reservar cita",cta2:"Ver servicios",trust:["Más de 17 años de experiencia","Formación especializada","Cuidado premium"]},
-  alt:{portrait:"Oksana, esteticista, en el estudio Oksaesthetic",art:"Retrato artístico de Oksana",about:"Oksana en el estudio",nb:"Cosmética profesional Natura Bissé en el estudio",cabin:"Cabina de tratamientos",lounge:"Zona de espera"},
+  alt:{portrait:"Oksana, esteticista, en el estudio Oksaesthetic",art:"Retrato artístico de Oksana",about:"Oksana en el estudio",nb:"Cosmética profesional Natura Bissé en el estudio",cabin:"Cabina de tratamientos",lounge:"Zona de espera",laser:"Oksana realizando depilación láser"},
   phil:{eyebrow:"Filosofía",title:"Belleza basada en el conocimiento y la experiencia",
     text:"Mi filosofía es preservar tu personalidad, cuidar la salud de tu piel y realzar tu belleza natural.",
     pillars:[{t:"Más de 17 años de experiencia",d:"Formación especializada, años de práctica y actualización constante."},
@@ -602,7 +602,7 @@ var COPY = {
   hero:{t1:"Natural beauty.",t2:"A professional approach.",
     sub:"Cosmetology, permanent makeup and laser hair removal. More than 17 years of professional experience, modern technology and personalised solutions for your beauty.",
     cta1:"Book a treatment",cta2:"View services",trust:["17+ years of experience","Specialist training","Premium care"]},
-  alt:{portrait:"Oksana, aesthetician, in the Oksaesthetic studio",art:"Artistic portrait of Oksana",about:"Oksana in the studio",nb:"Natura Bissé professional skincare in the studio",cabin:"Treatment room",lounge:"Waiting area"},
+  alt:{portrait:"Oksana, aesthetician, in the Oksaesthetic studio",art:"Artistic portrait of Oksana",about:"Oksana in the studio",nb:"Natura Bissé professional skincare in the studio",cabin:"Treatment room",lounge:"Waiting area",laser:"Oksana performing laser hair removal"},
   phil:{eyebrow:"Philosophy",title:"Beauty built on knowledge and experience",
     text:"My philosophy is to preserve your individuality, look after the health of your skin and bring out your natural beauty.",
     pillars:[{t:"17+ years of experience",d:"Specialist training, years of practice and continuous professional development."},
@@ -660,7 +660,7 @@ function cardHtml(s,t,limit){
     rows.forEach(function(r){body+=rowHtml(r,t,collapse&&n>=limit);n++;});
   });
   var media=s.media;
-  if(s.key==="laser") media='<div class="media tech"><span>'+esc(t.svc.laserTag)+'</span><b>GSD Coolite Bolt</b><ul>'+t.svc.laserFeat.map(function(f){return '<li>· '+esc(f)+'</li>';}).join("")+'</ul></div>';
+  if(s.key==="laser") media='<div class="media"><img src="laser.webp" alt="'+esc(t.alt.laser)+'" loading="lazy" style="object-position:50% 40%"></div>';
   var title=tr(s.title);
   return '<article class="card" data-key="'+s.key+'">'+(media||'')+'<div class="card-in"><h3>'+esc(title)+'</h3><p>'+esc(tr(s.desc))+'</p></div><ul class="pl">'+body+'</ul>'+
     '<div class="card-act">'+(collapse?'<button type="button" class="toggle" aria-expanded="false"><span class="c">'+esc(t.svc.show)+' · '+total+'</span><span class="o">'+esc(t.svc.hide)+'</span><i aria-hidden="true"></i></button>':'')+
